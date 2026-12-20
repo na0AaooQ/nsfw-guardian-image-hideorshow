@@ -5,16 +5,16 @@ const root = join(__dirname, '..');
 const site = 'https://na0aaooq.github.io/nsfw-guardian-image-hideorshow/';
 const watchUrl = 'https://www.youtube.com/watch?v=s4CxPT-Qi_g';
 const dates = {
-  ja: '2026年12月20日',
-  en: 'December 20, 2026',
-  es: '20 de diciembre de 2026',
-  hi: '20 दिसंबर 2026',
-  ko: '2026년 12월 20일',
-  'zh-Hans': '2026年12月20日',
-  'zh-Hant': '2026年12月20日',
-  tr: '20 Aralık 2026',
-  ar: '20 ديسمبر 2026',
-  vi: 'ngày 20 tháng 12 năm 2026',
+  ja: '2026年12月21日',
+  en: 'December 21, 2026',
+  es: '21 de diciembre de 2026',
+  hi: '21 दिसंबर 2026',
+  ko: '2026년 12월 21일',
+  'zh-Hans': '2026年12月21日',
+  'zh-Hant': '2026年12月21日',
+  tr: '21 Aralık 2026',
+  ar: '21 ديسمبر 2026',
+  vi: 'ngày 21 tháng 12 năm 2026',
 };
 const languages = Object.keys(dates);
 const types = ['privacy-policy.html', 'manual.html'];
