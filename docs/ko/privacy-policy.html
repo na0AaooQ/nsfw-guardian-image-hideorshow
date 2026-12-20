@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>개인정보 처리방침 | がぞうみまもり</title>
-  <meta name="description" content="Chrome 확장 프로그램 'がぞうみまもり (Gazou Mimamori) | X 민감한 이미지 필터'의 개인정보 처리방침입니다. 이미지 판정은 브라우저 내부에서 처리되며 이미지 데이터나 개인정보를 외부 서버로 전송하지 않습니다.">
+  <meta name="description" content="Chrome 확장 프로그램 ‘がぞうみまもり (Gazou Mimamori) | X 민감한 이미지 필터’의 개인정보 처리방침입니다. 브라우저 내 이미지 판정, Chrome 설정 저장 및 동기화, 확장 프로그램에서 사용하는 권한, 공개 문서 웹사이트의 정보 처리 방식을 설명합니다.">
   <link rel="canonical" href="https://na0aaooq.github.io/nsfw-guardian-image-hideorshow/ko/privacy-policy.html">
   <link rel="alternate" hreflang="ja" href="https://na0aaooq.github.io/nsfw-guardian-image-hideorshow/privacy-policy.html">
   <link rel="alternate" hreflang="en" href="https://na0aaooq.github.io/nsfw-guardian-image-hideorshow/en/privacy-policy.html">
@@ -244,6 +244,8 @@
       h1 { font-size: 22px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
   <div class="container">
@@ -267,24 +269,65 @@
     <div class="header">
       <div class="product-name">🛡️ がぞうみまもり (Gazou Mimamori) | X 민감한 이미지 필터</div>
       <h1>개인정보 처리방침</h1>
-      <div class="updated">최종 업데이트: 2026년 7월 2일</div>
+      <div class="updated">최종 업데이트: 2026년 12월 21일</div>
     </div>
 
     <div class="summary-box">
-      <p>📌 이 Google Chrome 확장 프로그램은 사용자의 이미지 데이터나 개인정보를 외부 서버로 전송하지 않습니다. 모든 처리는 사용자의 브라우저 내부에서 완료됩니다. 확장 프로그램은 무료로 이용할 수 있습니다.</p>
+      <p>📌 이 무료 Google Chrome 확장 프로그램은 브라우저 내부에서 이미지 판정을 완료합니다. 이미지 데이터나 판정 결과를 외부 서버로 전송하지 않습니다.</p>
+      <p>Chrome 동기화 기능을 통해 같은 Google 계정으로 사용하는 다른 호환 Chrome 환경에서도 확장 프로그램 설정을 이용할 수 있습니다.</p>
+      <p>설정이 다른 Google 계정에 자동으로 공유되지는 않습니다.</p>
+      <p><a href="#chrome-sync">Chrome 설정 저장 및 동기화</a>와 <a href="#public-documentation-website">공개 문서 웹사이트의 정보 처리</a>를 확인해 주세요.</p>
     </div>
 
     <div class="notice-box">
       <p>이 한국어 버전은 참고를 위해 제공됩니다. 일본어 버전과 이 한국어 버전의 내용이 일치하지 않는 경우에는 일본어 버전이 우선합니다.</p>
     </div>
 
-    <h2>목차</h2>
+    <p><a class="demo-video-toc-link" href="#toc-title">목차 보기</a></p>
+
+    <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+      <h2 id="demo-video-title">앱 소개 영상</h2>
+      <p>이 영상에서 Gazou Mimamori의 목적, 설치 방법, 사용법을 확인할 수 있습니다.</p>
+      <p>영상은 일본어로 제공됩니다. YouTube 자막이나 번역 기능을 이용할 수 있는 경우가 있습니다.</p>
+      <div id="demo-video-connection">
+        <p>영상을 표시하도록 선택한 경우에만 플레이어가 로드됩니다. 표시하면 YouTube 및 관련 서비스에 연결되며 IP 주소나 브라우저 정보 등이 전송될 수 있습니다. 쿠키나 유사 기술이 사용될 수도 있습니다.</p>
+        <p>영상은 YouTube의 개인정보 보호 강화 모드로 삽입되어 있습니다.</p>
+        <p>자세한 내용은 <a href="#youtube-embedded-video">개인정보 처리방침</a>과 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>을 확인해 주세요.</p>
+        <p>버튼을 누른 후에만 플레이어가 YouTube에 연결됩니다.</p>
+      </div>
+      <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>동의하고 영상 표시</button>
+      <button type="button" data-demo-video-hide hidden>영상 닫기</button>
+      <div data-demo-video-player></div>
+      <div role="status"></div>
+      <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">YouTube에서 보기(새 탭에서 열림)</a></p>
+      <p>영상은 자동 재생되지 않습니다. 플레이어가 표시되면 재생 버튼을 눌러 주세요.</p>
+      <p>영상의 화면과 조작 방법은 현재 버전과 일부 다를 수 있습니다.</p>
+      <p>영상을 시청하지 않아도 설명과 이미지로 확장 프로그램의 사용법을 확인할 수 있습니다.</p>
+    </section>
+
+    <h2 id="toc-title" tabindex="-1">목차</h2>
     <ul>
+      <li><a href="#demo-video">앱 소개 영상</a></li>
       <li><a href="#introduction">1. 소개</a></li>
       <li><a href="#information_we_collect">2. 수집 및 처리하는 정보</a></li>
       <li><a href="#information_not_collect">3. 수집하지 않는 정보</a></li>
-      <li><a href="#how_information_is_processed">4. 정보 처리 방법</a></li>
-      <li><a href="#information_provision_to_third_parties">5. 제3자 제공</a></li>
+      <li><a href="#how_information_is_processed">4. 정보 처리 방법</a>
+        <ul>
+          <li><a href="#chrome-sync">Chrome 설정 저장 및 동기화</a></li>
+          <li><a href="#diagnostic-logs">브라우저 개발자 콘솔의 진단 로그</a></li>
+        </ul>
+      </li>
+      <li><a href="#information_provision_to_third_parties">5. 제3자 제공</a>
+        <ul>
+          <li><a href="#limited-use">Chrome 웹 스토어 사용자 데이터 정책 준수</a></li>
+        </ul>
+      </li>
+      <li><a href="#public-documentation-website">공개 문서 웹사이트의 정보 처리</a>
+        <ul>
+          <li><a href="#github-pages">GitHub Pages를 통한 공개 문서 제공</a></li>
+          <li><a href="#youtube-embedded-video">공개 문서 웹사이트에 삽입된 YouTube 영상</a></li>
+        </ul>
+      </li>
       <li><a href="#authority_to_use">6. 사용하는 권한</a></li>
       <li><a href="#security">7. 보안</a></li>
       <li><a href="#childrens_privacy">8. 아동의 개인정보 보호</a></li>
@@ -295,12 +338,12 @@
 
     <h2 id="introduction">1. 소개</h2>
     <p>“がぞうみまもり (Gazou Mimamori) | X 민감한 이미지 필터”(이하 “본 확장 프로그램”)는 X(구 Twitter)의 타임라인 및 다이렉트 메시지에 표시되는 불쾌감을 줄 수 있거나 노골적인 이미지를 자동으로 감지하여 차단하는 Chrome 확장 프로그램입니다.</p>
-    <p>이 페이지에서는 본 확장 프로그램이 취급하는 정보와 그 처리 방법을 안내합니다.</p>
+    <p>이 페이지는 확장 프로그램이 처리하는 정보와 처리 방식, 공개 문서 웹사이트의 정보 처리 방식을 설명합니다.</p>
     <p>본 확장 프로그램의 기능 개요는 <a href="../gazou_mimamori_overview.pdf" target="_blank" rel="noopener">📖 がぞうみまもり 소개 자료(PDF)</a>를 참조해 주세요.</p>
     <p>본 확장 프로그램의 사용 방법은 <a href="./manual.html" target="_blank" rel="noopener">📖 사용 설명서</a>를 참조해 주세요.</p>
 
     <h2 id="information_we_collect">2. 수집 및 처리하는 정보</h2>
-    <p>본 확장 프로그램은 다음 정보를 처리합니다.</p>
+    <p>확장 프로그램은 다음 정보를 처리합니다.</p>
     <table>
       <tr>
         <th>정보 유형</th>
@@ -308,39 +351,87 @@
         <th>외부 전송</th>
       </tr>
       <tr>
-        <td>X에 표시되는 이미지 데이터</td>
-        <td>불쾌감을 줄 수 있거나 노골적인 이미지인지 판정하기 위해 사용하며, 사용자의 브라우저 내부에서만 처리합니다.</td>
+        <td>X에 표시된 이미지 데이터</td>
+        <td>브라우저 내 이미지 판정</td>
         <td>없음</td>
       </tr>
       <tr>
-        <td>확장 프로그램 설정값<br>(활성화/비활성화 상태, 민감도 임계값 및 표시 언어)</td>
-        <td>브라우저의 Chrome <code>storage.sync</code>에 저장됩니다(동기화 가능).</td>
+        <td>이미지 URL 및 식별자</td>
+        <td>이미지 가져오기, 판정 대상 식별 및 표시 제어</td>
+        <td>이미지 제공처에 요청을 보냅니다. 외부 분석 서비스로 전송하지 않습니다.</td>
+      </tr>
+      <tr>
+        <td>판정 결과 및 점수</td>
+        <td>이미지 차단 및 표시 제어</td>
         <td>없음</td>
+      </tr>
+      <tr>
+        <td>설정값(활성화 여부, 민감도 임계값, 표시 언어)</td>
+        <td>Chrome <code>storage.sync</code>에 저장</td>
+        <td>Chrome 동기화를 통해 동기화될 수 있습니다.</td>
       </tr>
     </table>
 
     <h2 id="information_not_collect">3. 수집하지 않는 정보</h2>
-    <p>본 확장 프로그램은 다음 정보를 수집, 기록 또는 전송하지 않습니다.</p>
+    <p>확장 프로그램에는 개발자가 다음 정보를 별도로 수집하거나 저장하는 기능이 없습니다.</p>
     <ul class="warn-list">
-      <li>이름, 이메일 주소, 주소 등 개인을 식별할 수 있는 정보</li>
-      <li>X 계정 정보 또는 로그인 정보</li>
-      <li>열람 기록, 게시물 내용 또는 다이렉트 메시지 내용</li>
-      <li>판정 후의 이미지 데이터 자체</li>
-      <li>판정 결과 또는 점수의 로그</li>
+      <li>이름, 이메일 주소, 주소 등의 개인 식별 정보</li>
+      <li>X 계정 또는 로그인 정보</li>
+      <li>방문 기록</li>
+      <li>X 게시물과 DM의 텍스트 내용</li>
+      <li>판정한 이미지 데이터 자체</li>
+      <li>판정 결과 및 점수 등의 이력</li>
     </ul>
+    <p>이미지 데이터와 판정 결과 등은 동작에 필요한 범위에서 브라우저 내부에서 처리됩니다. DM에 첨부된 이미지는 판정 대상입니다.</p>
 
     <h2 id="how_information_is_processed">4. 정보 처리 방법</h2>
-    <p>본 확장 프로그램의 모든 처리는 사용자의 브라우저(Chrome) 내부에서 완료됩니다.</p>
+    <h3>브라우저 내 이미지 판정</h3>
+    <p>이미지 판정은 Chrome 브라우저 내에서 완료됩니다.</p>
     <ul>
-      <li>이미지 판정은 브라우저 내에서 Offscreen Document API를 사용하여 실행됩니다.</li>
-      <li>AI 모델(NSFWJS / TensorFlow.js)은 브라우저에 로드되어 로컬에서 추론을 수행합니다.</li>
-      <li>이미지 처리를 위해 외부 API 또는 외부 서버를 사용하지 않습니다.</li>
-      <li>판정 결과는 화면 표시 제어에만 사용되며 저장되거나 전송되지 않습니다.</li>
-      <li>설정값(활성화/비활성화 상태, 민감도 및 표시 언어)은 브라우저의 Chrome <code>storage.sync</code>에 저장됩니다.</li>
+      <li>판정은 브라우저의 Offscreen Document에서 실행됩니다.</li>
+      <li>확장 프로그램은 내장된 AI 모델(NSFWJS / TensorFlow.js)을 로드하고 로컬에서 추론합니다.</li>
+      <li>이미지를 가져와야 할 경우 해당 이미지의 제공처에 연결할 수 있습니다.</li>
+      <li>판정 결과는 브라우저 내에서 이미지 차단과 표시 제어 및 동작 확인에 사용됩니다.</li>
+      <li>이미지 데이터나 판정 결과를 외부 AI 판정 서비스 또는 개발자 서버에 전송하는 기능은 없습니다.</li>
     </ul>
 
+    <h3 id="chrome-sync">Chrome 설정 저장 및 동기화</h3>
+    <p>확장 프로그램 설정(활성화 여부, 민감도 임계값, 표시 언어)은 Chrome의 <code>storage.sync</code>에 저장됩니다.</p>
+    <p>Chrome 로그인 상태와 동기화 설정에 따라 Google의 Chrome 동기화 기능으로 로그인한 다른 호환 환경에 설정이 동기화될 수 있습니다. 예를 들어 같은 Google 계정을 사용하는 다른 호환 컴퓨터의 Chrome에서 설정을 이용할 수 있습니다.</p>
+    <p>Chrome 설정 동기화를 끄면 다른 Chrome 환경에 동기화되지 않습니다. 다른 Google 계정으로 자동 공유되지도 않습니다.</p>
+    <p>개발자는 별도의 서버에서 설정을 수집하거나 관리하지 않습니다. 이미지 데이터, 이미지 URL, 판정 결과와 점수 등은 설정 동기화에 포함되지 않습니다.</p>
+    <p><a href="https://developer.chrome.com/docs/extensions/reference/api/storage" target="_blank" rel="noopener noreferrer">Chrome Storage API</a> 및 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>을 확인해 주세요.</p>
+
+    <h3 id="diagnostic-logs">브라우저 개발자 콘솔의 진단 로그</h3>
+    <p>확장 프로그램은 동작 확인과 문제 조사를 위해 브라우저 개발자 콘솔에 진단 정보를 출력할 수 있습니다.</p>
+    <p>진단 정보에는 설정, 이미지 URL 일부, 이미지 식별자, 판정 점수, 처리 상태, 오류 정보 등이 포함될 수 있습니다.</p>
+    <p>정보는 브라우저 콘솔에 출력됩니다. 확장 프로그램이 진단 로그를 개발자 서버나 외부 분석 서비스로 전송하거나 자체적으로 영구 저장하는 기능은 없습니다.</p>
+
     <h2 id="information_provision_to_third_parties">5. 제3자 제공</h2>
-    <p>본 확장 프로그램은 어떠한 제3자에게도 정보를 제공, 판매 또는 공유하지 않습니다.</p>
+    <p>확장 프로그램에는 이미지 데이터나 판정 결과 등을 제3자 서버에 전송하는 기능이 없습니다. 개발자는 이러한 정보를 수집, 판매하거나 제3자에게 제공하지 않습니다.</p>
+    <p><a href="#chrome-sync">Chrome의 기본 설정 동기화</a>와 <a href="#public-documentation-website">공개 문서 웹사이트의 제3자 서비스 연결</a>에 관한 항목을 확인해 주세요.</p>
+
+    <h3 id="limited-use">Chrome 웹 스토어 사용자 데이터 정책 준수</h3>
+    <p>확장 프로그램은 제한적 사용(Limited Use) 요건을 포함한 Chrome 웹 스토어 사용자 데이터 정책에 따라 사용자 데이터를 처리합니다.</p>
+    <p><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer">Chrome 웹 스토어 제한적 사용 요건</a></p>
+
+    <h2 id="public-documentation-website">공개 문서 웹사이트의 정보 처리</h2>
+
+    <h3 id="github-pages">GitHub Pages를 통한 공개 문서 제공</h3>
+    <p>개인정보 처리방침과 사용 설명서 등은 GitHub에서 제공하는 GitHub Pages에 게시됩니다.</p>
+    <p>GitHub의 공식 설명에 따르면 GitHub Pages 사이트에 접속하면 GitHub 로그인 여부와 관계없이 보안 목적으로 방문자의 IP 주소를 기록하고 저장합니다.</p>
+    <p>해당 정보는 GitHub가 처리합니다. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">GitHub Pages 공식 문서</a>와 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub 개인정보 처리방침</a>을 확인해 주세요.</p>
+
+    <h3 id="youtube-embedded-video">공개 문서 웹사이트에 삽입된 YouTube 영상</h3>
+    <p>이 웹사이트의 개인정보 처리방침과 사용 설명서에는 YouTube 개인정보 보호 강화 모드를 적용한 앱 소개 영상이 삽입되어 있습니다.</p>
+    <p>페이지를 열기만 하면 플레이어가 로드되지 않습니다. 영상을 표시하도록 선택할 때만 플레이어가 로드되어 YouTube와 관련 서비스에 연결됩니다.</p>
+    <p>이 연결로 IP 주소, 브라우저나 기기 정보, 참조 정보 등이 YouTube와 관련 서비스에 전송될 수 있습니다. 영상을 표시하거나 시청할 때 제3자 서비스가 쿠키나 유사 기술을 사용할 수 있습니다.</p>
+    <p><a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>과 <a href="https://www.youtube.com/t/terms?hl=ko" target="_blank" rel="noopener noreferrer">YouTube 서비스 약관</a>을 확인해 주세요.</p>
+    <p>영상은 자동 재생되지 않습니다. 시청하지 않아도 설명과 이미지로 사용법을 확인할 수 있습니다.</p>
+    <p>영상을 닫으면 플레이어가 제거되지만 이미 YouTube와 관련 서비스에 전송된 정보나 제3자가 저장한 쿠키 등은 삭제되지 않습니다.</p>
+    <p>직접 링크를 선택하면 YouTube 웹사이트로 이동합니다.</p>
+    <p>이 사이트는 삽입 영상을 통해 개인별 시청 이력을 자체 수집하거나 저장하지 않으며 영상 표시 동의를 영구 저장하지 않습니다. 영상 게시를 위한 자체 분석 또는 추적 기능도 추가하지 않았습니다.</p>
+    <p>영상은 공개 문서 사이트에 게시되며 확장 프로그램의 이미지 데이터, 판정 결과, 점수, 설정 등의 처리 방식을 변경하지 않습니다.</p>
 
     <h2 id="authority_to_use">6. 사용하는 권한</h2>
     <p>본 확장 프로그램이 요청하는 Chrome 권한과 사용 이유는 다음과 같습니다.</p>

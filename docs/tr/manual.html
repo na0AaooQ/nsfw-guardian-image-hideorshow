@@ -491,6 +491,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -515,17 +517,43 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり | <span style="white-space: nowrap;">Xセンシティブ画像フィルター</span></div>
     <h1>Kullanım Kılavuzu</h1>
-    <div class="updated">Son güncelleme: 30 Eylül 2026 / Desteklenen sürüm: v2.2.1</div>
+    <div class="updated">Son güncelleme: 21 Aralık 2026 / Desteklenen sürüm: v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 Bu Google Chrome uzantısı, görüntü verilerinizi veya kişisel bilgilerinizi hiçbir dış sunucuya göndermez. Tüm işlemler tarayıcınızın içinde tamamlanır. Uzantı ücretsiz olarak kullanılabilir.</p>
+    <p>📌 Bu ücretsiz Google Chrome uzantısı, görselleri tamamen tarayıcınızda sınıflandırır. Görsel verilerini veya sınıflandırma sonuçlarını harici sunuculara göndermez.</p>
+    <p>Chrome’un senkronizasyon özelliği uzantı ayarlarını, aynı Google Hesabı ile kullanılan diğer uyumlu Chrome ortamlarıyla senkronize edebilir.</p>
+    <p>Ayarlar başka Google Hesaplarıyla otomatik olarak paylaşılmaz.</p>
+    <p>Ayarların saklanması ve senkronizasyonu ile herkese açık dokümantasyon sitesindeki veri işleme hakkında <a href="./privacy-policy.html">Gizlilik Politikası</a> belgesine bakın.</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">İçindekilere git</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">Uygulama tanıtım videosu</h2>
+    <p>Bu video Gazou Mimamori’nin amacını, nasıl kurulacağını ve nasıl kullanılacağını anlatır.</p>
+    <p>Video Japoncadır. YouTube altyazıları veya çeviri özellikleri kullanılabilir durumda olabilir.</p>
+    <div id="demo-video-connection">
+      <p>Oynatıcı yalnızca videoyu göstermeyi seçtiğinizde yüklenir. Oynatıcı açıldığında YouTube ve ilgili hizmetlere bağlanılır; IP adresiniz ve tarayıcı bilgileriniz gibi veriler gönderilebilir. Çerezler veya benzer teknolojiler de kullanılabilir.</p>
+      <p>Video, YouTube’un Gizlilikle Geliştirilmiş Modu kullanılarak yerleştirilmiştir.</p>
+      <p>Ayrıntılar için <a href="./privacy-policy.html#youtube-embedded-video">Gizlilik Politikası</a> ve <a href="https://policies.google.com/privacy?hl=tr" target="_blank" rel="noopener noreferrer">Google Gizlilik Politikası</a> belgelerine bakın.</p>
+      <p>Oynatıcı ancak düğmeye bastıktan sonra YouTube’a bağlanır.</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>Kabul et ve videoyu göster</button>
+    <button type="button" data-demo-video-hide hidden>Videoyu kapat</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">YouTube'da izle (yeni sekmede açılır)</a></p>
+    <p>Video otomatik oynatılmaz. Oynatıcı göründüğünde oynatma düğmesine basın.</p>
+    <p>Videodaki bazı ekranlar ve adımlar güncel sürümden farklı olabilir.</p>
+    <p>Uzantının nasıl kullanıldığını videoyu izlemeden metin ve görsellerden öğrenebilirsiniz.</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>İçindekiler</h2>
+  <h2 id="toc-title" tabindex="-1">İçindekiler</h2>
   <ul>
+    <li><a href="#demo-video">Uygulama tanıtım videosu</a></li>
     <li><a href="#introduction">1. Giriş</a></li>
     <li><a href="#install">2. Chrome Uzantısını Yükleme</a></li>
     <li><a href="#sensitivity">3. Görüntü Engelleme Hassasiyet Eşiği</a></li>

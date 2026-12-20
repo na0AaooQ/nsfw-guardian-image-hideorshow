@@ -493,6 +493,8 @@
       th, td { overflow-wrap: anywhere; word-break: break-word; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -516,15 +518,41 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり | Xセンシティブ画像フィルター</div>
     <h1>Manual de uso</h1>
-    <div class="updated">Última actualización: 30 de septiembre de 2026 / Versión compatible: v2.2.1</div>
+    <div class="updated">Última actualización: 21 de diciembre de 2026 / Versión compatible: v2.2.1</div>
   </div>
 
   <div class="summary-box">
-    <p>📌 Esta extensión de Google Chrome no envía sus datos de imagen ni su información personal a ningún servidor externo. Todo el procesamiento se completa únicamente dentro de su navegador. Esta función es gratuita.</p>
+    <p>📌 Esta extensión gratuita de Google Chrome clasifica las imágenes íntegramente en tu navegador. No envía datos de imágenes ni resultados de clasificación a servidores externos.</p>
+    <p>Chrome puede sincronizar la configuración con otros entornos compatibles de Chrome donde uses la misma cuenta de Google.</p>
+    <p>La configuración no se comparte automáticamente con otras cuentas de Google.</p>
+    <p>Consulta la <a href="./privacy-policy.html">Política de privacidad</a> para conocer cómo se guarda y sincroniza la configuración y cómo se tratan los datos en el sitio de documentación pública.</p>
   </div>
 
-  <h2>Contenido</h2>
+  <p><a class="demo-video-toc-link" href="#toc-title">Ver el índice</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">Vídeo de presentación de la aplicación</h2>
+    <p>Este vídeo explica para qué sirve Gazou Mimamori, cómo instalarlo y cómo usarlo.</p>
+    <p>El vídeo está en japonés. Es posible que haya subtítulos o funciones de traducción en YouTube.</p>
+    <div id="demo-video-connection">
+      <p>El reproductor solo se carga si eliges mostrarlo. Al hacerlo, se conecta a YouTube y a servicios relacionados y puede enviar datos como tu dirección IP e información del navegador. También pueden usarse cookies o tecnologías similares.</p>
+      <p>El vídeo está insertado con el modo de privacidad mejorada de YouTube.</p>
+      <p>Consulta la <a href="./privacy-policy.html#youtube-embedded-video">Política de privacidad</a> y la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.</p>
+      <p>El reproductor solo se conecta a YouTube después de pulsar el botón.</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>Aceptar y mostrar el vídeo</button>
+    <button type="button" data-demo-video-hide hidden>Cerrar vídeo</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">Ver en YouTube (se abre en una pestaña nueva)</a></p>
+    <p>El vídeo no se reproduce automáticamente. Cuando aparezca el reproductor, pulsa su botón de reproducción.</p>
+    <p>Algunas pantallas o pasos del vídeo pueden diferir de la versión actual.</p>
+    <p>Puedes aprender a usar la extensión con el texto y las imágenes sin ver el vídeo.</p>
+  </section>
+
+  <h2 id="toc-title" tabindex="-1">Contenido</h2>
   <ul>
+    <li><a href="#demo-video">Vídeo de presentación de la aplicación</a></li>
     <li><a href="#introduction">1. Introducción</a></li>
     <li><a href="#install">2. Cómo instalar la extensión de Chrome</a></li>
     <li><a href="#sensitivity">3. Umbral de sensibilidad para bloquear imágenes</a></li>

@@ -491,6 +491,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -515,17 +517,43 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり | Xセンシティブ画像フィルター</div>
     <h1>使用手冊</h1>
-    <div class="updated">最後更新：2026年9月30日 / 支援版本：v2.2.1</div>
+    <div class="updated">最後更新：2026年12月21日 / 支援版本：v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 本 Google Chrome 擴充功能不會將您的圖片資料或個人資訊傳送到任何外部伺服器。所有處理都只在您的瀏覽器內完成。本擴充功能可免費使用。</p>
+    <p>📌 這款免費的 Google Chrome 擴充功能完全在瀏覽器內判定圖片，不會將圖片資料或判定結果傳送至外部伺服器。</p>
+    <p>Chrome 同步功能可能將擴充功能設定同步至使用同一 Google 帳戶的其他相容 Chrome 環境。</p>
+    <p>設定不會自動與其他 Google 帳戶共用。</p>
+    <p>關於設定的儲存、同步及公開文件網站的資料處理，請參閱<a href="./privacy-policy.html">隱私權政策</a>。</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">查看目錄</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">應用程式介紹影片</h2>
+    <p>本影片介紹 Gazou Mimamori 的用途、安裝方式及使用方法。</p>
+    <p>本影片為日語版。YouTube 可能提供字幕或翻譯功能。</p>
+    <div id="demo-video-connection">
+      <p>只有在您選擇顯示影片後才會載入播放器。顯示時會連線至 YouTube 及相關服務，可能傳送 IP 位址、瀏覽器資訊等，也可能使用 Cookie 或類似技術。</p>
+      <p>影片以 YouTube 的加強隱私權模式嵌入。</p>
+      <p>詳情請參閱<a href="./privacy-policy.html#youtube-embedded-video">隱私權政策</a>與 <a href="https://policies.google.com/privacy?hl=zh-TW" target="_blank" rel="noopener noreferrer">Google 隱私權政策</a>。</p>
+      <p>播放器在您按下按鈕後才會連線至 YouTube。</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>同意並顯示影片</button>
+    <button type="button" data-demo-video-hide hidden>關閉影片</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">在 YouTube 上觀看（在新分頁開啟）</a></p>
+    <p>影片不會自動播放。播放器顯示後，請按播放按鈕。</p>
+    <p>影片中的畫面或操作方式可能與目前版本略有不同。</p>
+    <p>您可直接從文字及圖片瞭解擴充功能的使用方式，無須觀賞影片。</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>目錄</h2>
+  <h2 id="toc-title" tabindex="-1">目錄</h2>
   <ul>
+    <li><a href="#demo-video">應用程式介紹影片</a></li>
     <li><a href="#introduction">1. 前言</a></li>
     <li><a href="#install">2. Chrome 擴充功能的安裝方法</a></li>
     <li><a href="#sensitivity">3. 圖片封鎖靈敏度（閾值）</a></li>

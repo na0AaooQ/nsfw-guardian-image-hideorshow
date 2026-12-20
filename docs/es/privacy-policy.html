@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de privacidad | がぞうみまもり</title>
-  <meta name="description" content="Política de privacidad de la extensión de Chrome “がぞうみまもり | Filtro de imágenes sensibles para X”. Explica que los datos de imagen y la información personal no se envían externamente y detalla los permisos utilizados.">
+  <meta name="description" content="Política de privacidad de la extensión de Chrome «がぞうみまもり | Filtro de imágenes sensibles para X». Explica la clasificación de imágenes en el navegador, el almacenamiento y la sincronización de la configuración en Chrome, los permisos de la extensión y el tratamiento de la información en el sitio web de documentación pública.">
   <link rel="canonical" href="https://na0aaooq.github.io/nsfw-guardian-image-hideorshow/es/privacy-policy.html">
   <link rel="alternate" hreflang="ja" href="https://na0aaooq.github.io/nsfw-guardian-image-hideorshow/privacy-policy.html">
   <link rel="alternate" hreflang="en" href="https://na0aaooq.github.io/nsfw-guardian-image-hideorshow/en/privacy-policy.html">
@@ -231,6 +231,8 @@
       th, td { overflow-wrap: anywhere; word-break: break-word; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
   <div class="container">
@@ -254,24 +256,65 @@
     <div class="header">
       <div class="product-name">🛡️ がぞうみまもり | Xセンシティブ画像フィルター</div>
       <h1>Política de privacidad</h1>
-      <div class="updated">Última actualización: 2 de julio de 2026</div>
+      <div class="updated">Última actualización: 21 de diciembre de 2026</div>
     </div>
 
     <div class="summary-box">
-      <p>📌 Esta extensión de Google Chrome no envía sus datos de imagen ni su información personal a ningún servidor externo. Todo el procesamiento se completa únicamente dentro de su navegador. Esta función es gratuita.</p>
+      <p>📌 Esta extensión gratuita de Google Chrome clasifica las imágenes íntegramente en tu navegador. No envía datos de imágenes ni resultados de clasificación a servidores externos.</p>
+      <p>Chrome puede sincronizar la configuración con otros entornos compatibles de Chrome donde uses la misma cuenta de Google.</p>
+      <p>La configuración no se comparte automáticamente con otras cuentas de Google.</p>
+      <p>Consulta <a href="#chrome-sync">Almacenamiento y sincronización de la configuración de Chrome</a> y <a href="#public-documentation-website">Tratamiento de datos en el sitio de documentación pública</a>.</p>
     </div>
 
     <div class="notice-box">
       <p>Esta versión en español se ofrece únicamente como referencia. Si existe alguna discrepancia entre la versión japonesa y esta versión en español, prevalecerá la versión japonesa.</p>
     </div>
 
-    <h2>Contenido</h2>
+    <p><a class="demo-video-toc-link" href="#toc-title">Ver el índice</a></p>
+
+    <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+      <h2 id="demo-video-title">Vídeo de presentación de la aplicación</h2>
+      <p>Este vídeo explica para qué sirve Gazou Mimamori, cómo instalarlo y cómo usarlo.</p>
+      <p>El vídeo está en japonés. Es posible que haya subtítulos o funciones de traducción en YouTube.</p>
+      <div id="demo-video-connection">
+        <p>El reproductor solo se carga si eliges mostrarlo. Al hacerlo, se conecta a YouTube y a servicios relacionados y puede enviar datos como tu dirección IP e información del navegador. También pueden usarse cookies o tecnologías similares.</p>
+        <p>El vídeo está insertado con el modo de privacidad mejorada de YouTube.</p>
+        <p>Consulta la <a href="#youtube-embedded-video">Política de privacidad</a> y la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.</p>
+        <p>El reproductor solo se conecta a YouTube después de pulsar el botón.</p>
+      </div>
+      <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>Aceptar y mostrar el vídeo</button>
+      <button type="button" data-demo-video-hide hidden>Cerrar vídeo</button>
+      <div data-demo-video-player></div>
+      <div role="status"></div>
+      <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">Ver en YouTube (se abre en una pestaña nueva)</a></p>
+      <p>El vídeo no se reproduce automáticamente. Cuando aparezca el reproductor, pulsa su botón de reproducción.</p>
+      <p>Algunas pantallas o pasos del vídeo pueden diferir de la versión actual.</p>
+      <p>Puedes aprender a usar la extensión con el texto y las imágenes sin ver el vídeo.</p>
+    </section>
+
+    <h2 id="toc-title" tabindex="-1">Contenido</h2>
     <ul>
+      <li><a href="#demo-video">Vídeo de presentación de la aplicación</a></li>
       <li><a href="#introduction">1. Introducción</a></li>
       <li><a href="#information_we_collect">2. Información que se recopila</a></li>
       <li><a href="#information_not_collect">3. Información que no se recopila</a></li>
-      <li><a href="#how_information_is_processed">4. Cómo se procesa la información</a></li>
-      <li><a href="#information_provision_to_third_parties">5. Comunicación a terceros</a></li>
+      <li><a href="#how_information_is_processed">4. Cómo se procesa la información</a>
+        <ul>
+          <li><a href="#chrome-sync">Almacenamiento y sincronización de la configuración de Chrome</a></li>
+          <li><a href="#diagnostic-logs">Registros de diagnóstico en la consola del navegador</a></li>
+        </ul>
+      </li>
+      <li><a href="#information_provision_to_third_parties">5. Comunicación a terceros</a>
+        <ul>
+          <li><a href="#limited-use">Cumplimiento de la política de datos de usuario de Chrome Web Store</a></li>
+        </ul>
+      </li>
+      <li><a href="#public-documentation-website">Tratamiento de datos en el sitio de documentación pública</a>
+        <ul>
+          <li><a href="#github-pages">Alojamiento en GitHub Pages</a></li>
+          <li><a href="#youtube-embedded-video">Vídeo de YouTube insertado en el sitio de documentación pública</a></li>
+        </ul>
+      </li>
       <li><a href="#authority_to_use">6. Permisos utilizados</a></li>
       <li><a href="#security">7. Seguridad</a></li>
       <li><a href="#childrens_privacy">8. Privacidad de los menores</a></li>
@@ -282,39 +325,96 @@
 
     <h2 id="introduction">1. Introducción</h2>
     <p>“がぞうみまもり | Xセンシティブ画像フィルター” (en adelante, “esta extensión”) es una extensión de Chrome que detecta y bloquea automáticamente las imágenes desagradables o explícitas que aparecen en la cronología y en los mensajes directos (DM) de X (antes Twitter).</p>
-    <p>Esta página explica qué información trata la extensión y cómo se gestiona.</p>
+    <p>Esta página explica qué información trata la extensión, cómo la trata y cómo se gestiona la información en el sitio de documentación pública.</p>
     <p>Para consultar una descripción general de sus funciones, consulte el <a href="../gazou_mimamori_overview.pdf" target="_blank" rel="noopener">📖 PDF de presentación de がぞうみまもり</a>.</p>
     <p>Para saber cómo utilizar la extensión, consulte el <a href="./manual.html" target="_blank" rel="noopener">📖 Manual de uso</a>.</p>
 
     <h2 id="information_we_collect">2. Información que se recopila</h2>
-    <p>La extensión recopila y procesa la siguiente información.</p>
+    <p>La extensión trata la siguiente información.</p>
     <table>
       <tr><th>Tipo de información</th><th>Uso</th><th>Transmisión externa</th></tr>
-      <tr><td>Datos de imagen mostrados en X</td><td>Determinar si una imagen es desagradable o explícita (se procesa únicamente dentro del navegador)</td><td>Ninguna</td></tr>
-      <tr><td>Valores de configuración de la extensión<br>(estado activado/desactivado, umbral de sensibilidad e idioma de visualización)</td><td>Se guardan en el almacenamiento local sincronizado de Chrome</td><td>Ninguna</td></tr>
+      <tr>
+        <td>Datos de imágenes mostradas en X</td>
+        <td>Clasificación de imágenes en el navegador</td>
+        <td>Ninguno</td>
+      </tr>
+      <tr>
+        <td>URL e identificadores de imágenes</td>
+        <td>Obtener y reconocer imágenes para clasificarlas y controlar su visualización</td>
+        <td>Se realizan solicitudes al origen de la imagen. No se envían datos a servicios de análisis externos.</td>
+      </tr>
+      <tr>
+        <td>Resultados y puntuaciones de clasificación</td>
+        <td>Bloquear imágenes y controlar su visualización</td>
+        <td>Ninguno</td>
+      </tr>
+      <tr>
+        <td>Configuración (activación, umbral de sensibilidad e idioma de la interfaz)</td>
+        <td>Se guarda en <code>storage.sync</code> de Chrome</td>
+        <td>Chrome puede sincronizarla.</td>
+      </tr>
     </table>
 
     <h2 id="information_not_collect">3. Información que no se recopila</h2>
-    <p>La extensión no recopila, registra ni envía la siguiente información:</p>
+    <p>La extensión no incluye mecanismos para que el desarrollador recopile o guarde por su cuenta los siguientes datos.</p>
     <ul class="warn-list">
-      <li>Información que permite identificarle, como su nombre, dirección de correo electrónico o domicilio</li>
-      <li>Información de su cuenta de X ni sus datos de inicio de sesión</li>
-      <li>Historial de navegación, contenido de publicaciones ni contenido de mensajes directos</li>
-      <li>Los propios datos de las imágenes evaluadas</li>
-      <li>Registros de resultados de evaluación ni puntuaciones</li>
+      <li>Datos identificativos como nombre, correo electrónico o dirección postal</li>
+      <li>Datos de la cuenta de X o de inicio de sesión</li>
+      <li>Historial de navegación</li>
+      <li>Texto de las publicaciones y los mensajes directos de X</li>
+      <li>Datos de las imágenes clasificadas</li>
+      <li>Historial de resultados y puntuaciones de clasificación</li>
     </ul>
+    <p>Los datos de imágenes y los resultados se procesan en el navegador según lo requiera la extensión. Las imágenes adjuntas a mensajes directos pueden clasificarse.</p>
 
     <h2 id="how_information_is_processed">4. Cómo se procesa la información</h2>
-    <p>Todo el procesamiento de la extensión se completa dentro de su navegador (Chrome).</p>
+    <h3>Clasificación de imágenes en el navegador</h3>
+    <p>La clasificación se realiza íntegramente en Chrome.</p>
     <ul>
-      <li>La evaluación de imágenes se ejecuta en el navegador mediante Offscreen Document API</li>
-      <li>El modelo de IA (NSFWJS / TensorFlow.js) se carga en el navegador y realiza la inferencia localmente</li>
-      <li>Los resultados de la evaluación solo se utilizan para controlar lo que se muestra en pantalla; no se guardan ni se envían</li>
-      <li>Los valores de configuración (estado activado/desactivado, sensibilidad e idioma de visualización) se guardan en <code>storage.sync</code> de Chrome</li>
+      <li>La clasificación se ejecuta en un Offscreen Document del navegador.</li>
+      <li>El modelo de IA incluido en la extensión (NSFWJS / TensorFlow.js) realiza la inferencia localmente.</li>
+      <li>Si necesita obtener una imagen, la extensión puede conectarse a su origen.</li>
+      <li>Los resultados se usan en el navegador para bloquear imágenes, controlar su visualización y verificar el funcionamiento.</li>
+      <li>La extensión no envía datos de imágenes ni resultados a servicios externos de clasificación por IA ni a los servidores del desarrollador.</li>
     </ul>
 
+    <h3 id="chrome-sync">Almacenamiento y sincronización de la configuración de Chrome</h3>
+    <p>La configuración (activación, umbral de sensibilidad e idioma de la interfaz) se guarda en <code>storage.sync</code> de Chrome.</p>
+    <p>Según el inicio de sesión y la configuración de sincronización, la función de Chrome que proporciona Google puede sincronizar los valores con otros entornos compatibles en los que hayas iniciado sesión. Por ejemplo, con otro ordenador compatible que use la misma cuenta de Google.</p>
+    <p>Si desactivas la sincronización de la configuración, no se sincroniza con otros entornos de Chrome ni se comparte automáticamente con otras cuentas de Google.</p>
+    <p>El desarrollador no recopila ni administra la configuración en servidores propios. La sincronización de la configuración no incluye datos ni URL de imágenes, resultados o puntuaciones.</p>
+    <p>Consulta la <a href="https://developer.chrome.com/docs/extensions/reference/api/storage" target="_blank" rel="noopener noreferrer">API de almacenamiento de Chrome</a> y la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a>.</p>
+
+    <h3 id="diagnostic-logs">Registros de diagnóstico en la consola del navegador</h3>
+    <p>La extensión puede mostrar diagnósticos en la consola de desarrollador para comprobar su funcionamiento e investigar problemas.</p>
+    <p>Pueden incluir ajustes, fragmentos de URL e identificadores de imágenes, puntuaciones, estados de procesamiento y errores.</p>
+    <p>Los registros se muestran en la consola local. La extensión no los envía al desarrollador ni a servicios de análisis externos ni los almacena de forma persistente por su cuenta.</p>
+
     <h2 id="information_provision_to_third_parties">5. Comunicación a terceros</h2>
-    <p>La extensión no proporciona, vende ni comparte información con ningún tercero.</p>
+    <p>La extensión no envía datos de imágenes ni resultados a servidores de terceros. El desarrollador no recopila, vende ni facilita estos datos a terceros.</p>
+    <p>Consulta las secciones sobre <a href="#chrome-sync">la sincronización de Chrome</a> y <a href="#public-documentation-website">las conexiones con terceros en el sitio de documentación pública</a>.</p>
+
+    <h3 id="limited-use">Cumplimiento de la política de datos de usuario de Chrome Web Store</h3>
+    <p>El tratamiento de datos por la extensión cumple la política de datos de usuario de Chrome Web Store, incluidos los requisitos de uso limitado (Limited Use).</p>
+    <p><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer">Requisitos de uso limitado de Chrome Web Store</a></p>
+
+    <h2 id="public-documentation-website">Tratamiento de datos en el sitio de documentación pública</h2>
+
+    <h3 id="github-pages">Alojamiento en GitHub Pages</h3>
+    <p>La documentación pública, como la Política de privacidad y el manual de usuario, se publica en GitHub Pages, un servicio de GitHub.</p>
+    <p>GitHub indica que registra y guarda la dirección IP del visitante por motivos de seguridad, haya iniciado sesión en GitHub o no.</p>
+    <p>GitHub trata estos datos. Consulta la <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">documentación de GitHub Pages</a> y la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Declaración general de privacidad de GitHub</a>.</p>
+
+    <h3 id="youtube-embedded-video">Vídeo de YouTube insertado en el sitio de documentación pública</h3>
+    <p>La Política de privacidad y el manual incluyen un vídeo de presentación con el modo de privacidad mejorada de YouTube.</p>
+    <p>Visitar la página no carga el reproductor insertado. Solo se carga y se conecta a YouTube y sus servicios relacionados cuando eliges mostrarlo.</p>
+    <p>Pueden enviarse a esos servicios la dirección IP, datos del navegador o dispositivo e información de referencia. Al mostrar o ver el vídeo, terceros pueden usar cookies o tecnologías similares.</p>
+    <p>Consulta la <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a> y las <a href="https://www.youtube.com/t/terms?hl=es" target="_blank" rel="noopener noreferrer">Condiciones del Servicio de YouTube</a>.</p>
+    <p>El vídeo no se reproduce automáticamente. Puedes consultar el texto y las imágenes sin verlo.</p>
+    <p>Al cerrar el vídeo se retira el reproductor. No se borran los datos ya enviados a YouTube o servicios relacionados ni las cookies guardadas por terceros.</p>
+    <p>El enlace directo lleva al sitio web de YouTube.</p>
+    <p>El sitio no recoge ni guarda por su cuenta el historial individual de visualización mediante el vídeo insertado ni guarda de forma persistente tu decisión de mostrarlo. No se han añadido analíticas ni seguimiento propios para el vídeo.</p>
+    <p>El vídeo forma parte de la documentación pública y no modifica cómo trata la extensión los datos de imágenes, los resultados, las puntuaciones o la configuración.</p>
 
     <h2 id="authority_to_use">6. Permisos utilizados</h2>
     <p>Los permisos de Chrome que solicita la extensión y los motivos de su uso son los siguientes.</p>

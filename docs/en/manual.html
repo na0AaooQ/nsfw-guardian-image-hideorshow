@@ -491,6 +491,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -515,17 +517,43 @@
   <div class="header">
     <div class="product-name">🛡️ Gazou Mimamori | Sensitive image filter for X</div>
     <h1>User Manual</h1>
-    <div class="updated">Last updated: September 30, 2026 / Supported version: v2.2.1</div>
+    <div class="updated">Last updated: December 21, 2026 / Supported version: v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 This Google Chrome extension never sends your image data or personal information to any external server. All processing is completed inside your browser. The extension is free to use.</p>
+    <p>📌 This free Google Chrome extension classifies images entirely in your browser. It does not send image data or classification results to external servers.</p>
+    <p>Chrome sync may make the extension’s settings available in other compatible Chrome environments where you use the same Google Account.</p>
+    <p>Settings are not automatically shared with other Google Accounts.</p>
+    <p>See the <a href="./privacy-policy.html">Privacy Policy</a> for details on settings storage and sync and on data handling on the public documentation website.</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">View contents</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">App Introduction Video</h2>
+    <p>This video explains what Gazou Mimamori does, how to install it, and how to use it.</p>
+    <p>The video is in Japanese. YouTube captions or translation features may be available.</p>
+    <div id="demo-video-connection">
+      <p>The video player loads only if you choose to show it. Showing it connects to YouTube and related services and may send information such as your IP address and browser details. Cookies or similar technologies may also be used.</p>
+      <p>The video is embedded using YouTube’s Privacy Enhanced Mode.</p>
+      <p>See the <a href="./privacy-policy.html#youtube-embedded-video">Privacy Policy</a> and <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> for details.</p>
+      <p>The video player only connects to YouTube after you select the button.</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>Agree and show video</button>
+    <button type="button" data-demo-video-hide hidden>Hide video</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">Watch on YouTube (opens in a new tab)</a></p>
+    <p>The video does not autoplay. To watch it, press Play in the YouTube player after it appears.</p>
+    <p>Some screens and steps shown in the video may differ from the current version.</p>
+    <p>You can learn how to use the extension from the text and images without watching the video.</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>Table of Contents</h2>
+  <h2 id="toc-title" tabindex="-1">Table of Contents</h2>
   <ul>
+    <li><a href="#demo-video">App Introduction Video</a></li>
     <li><a href="#introduction">1. Introduction</a></li>
     <li><a href="#install">2. How to Install the Chrome Extension</a></li>
     <li><a href="#sensitivity">3. Image Blocking Sensitivity Threshold</a></li>

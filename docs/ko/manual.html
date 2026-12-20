@@ -491,6 +491,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -515,17 +517,43 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり (Gazou Mimamori) | X 민감한 이미지 필터</div>
     <h1>사용 설명서</h1>
-    <div class="updated">최종 업데이트: 2026년 9월 30일 / 지원 버전: v2.2.1</div>
+    <div class="updated">최종 업데이트: 2026년 12월 21일 / 지원 버전: v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 이 Google Chrome 확장 프로그램은 사용자의 이미지 데이터나 개인정보를 외부 서버로 전송하지 않습니다. 모든 처리는 사용자의 브라우저 내부에서 완료됩니다. 확장 프로그램은 무료로 이용할 수 있습니다.</p>
+    <p>📌 이 무료 Google Chrome 확장 프로그램은 브라우저 내부에서 이미지 판정을 완료합니다. 이미지 데이터나 판정 결과를 외부 서버로 전송하지 않습니다.</p>
+    <p>Chrome 동기화 기능을 통해 같은 Google 계정으로 사용하는 다른 호환 Chrome 환경에서도 확장 프로그램 설정을 이용할 수 있습니다.</p>
+    <p>설정이 다른 Google 계정에 자동으로 공유되지는 않습니다.</p>
+    <p>설정 저장 및 동기화와 공개 문서 웹사이트의 정보 처리에 대해서는 <a href="./privacy-policy.html">개인정보 처리방침</a>을 확인해 주세요.</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">목차 보기</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">앱 소개 영상</h2>
+    <p>이 영상에서 Gazou Mimamori의 목적, 설치 방법, 사용법을 확인할 수 있습니다.</p>
+    <p>영상은 일본어로 제공됩니다. YouTube 자막이나 번역 기능을 이용할 수 있는 경우가 있습니다.</p>
+    <div id="demo-video-connection">
+      <p>영상을 표시하도록 선택한 경우에만 플레이어가 로드됩니다. 표시하면 YouTube 및 관련 서비스에 연결되며 IP 주소나 브라우저 정보 등이 전송될 수 있습니다. 쿠키나 유사 기술이 사용될 수도 있습니다.</p>
+      <p>영상은 YouTube의 개인정보 보호 강화 모드로 삽입되어 있습니다.</p>
+      <p>자세한 내용은 <a href="./privacy-policy.html#youtube-embedded-video">개인정보 처리방침</a>과 <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>을 확인해 주세요.</p>
+      <p>버튼을 누른 후에만 플레이어가 YouTube에 연결됩니다.</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>동의하고 영상 표시</button>
+    <button type="button" data-demo-video-hide hidden>영상 닫기</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">YouTube에서 보기(새 탭에서 열림)</a></p>
+    <p>영상은 자동 재생되지 않습니다. 플레이어가 표시되면 재생 버튼을 눌러 주세요.</p>
+    <p>영상의 화면과 조작 방법은 현재 버전과 일부 다를 수 있습니다.</p>
+    <p>영상을 시청하지 않아도 설명과 이미지로 확장 프로그램의 사용법을 확인할 수 있습니다.</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>목차</h2>
+  <h2 id="toc-title" tabindex="-1">목차</h2>
   <ul>
+    <li><a href="#demo-video">앱 소개 영상</a></li>
     <li><a href="#introduction">1. 소개</a></li>
     <li><a href="#install">2. Chrome 확장 프로그램 설치 방법</a></li>
     <li><a href="#sensitivity">3. 이미지 차단 민감도 임계값</a></li>
