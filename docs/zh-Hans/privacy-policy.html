@@ -244,6 +244,8 @@
       h1 { font-size: 22px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
   <div class="container">
@@ -267,24 +269,65 @@
     <div class="header">
       <div class="product-name">🛡️ がぞうみまもり | Xセンシティブ画像フィルター</div>
       <h1>隐私政策</h1>
-      <div class="updated">最后更新：2026年7月2日</div>
+      <div class="updated">最后更新：2026年12月20日</div>
     </div>
 
     <div class="summary-box">
-      <p>📌 本 Google Chrome 扩展程序不会将您的图片数据或个人信息发送到任何外部服务器。所有处理都只在您的浏览器内完成。本扩展程序可免费使用。</p>
+      <p>📌 这款免费的 Google Chrome 扩展程序完全在浏览器内判定图片，不会向外部服务器发送图片数据或判定结果。</p>
+      <p>Chrome 的同步功能可能将扩展程序设置同步到使用同一 Google 账号的其他兼容 Chrome 环境。</p>
+      <p>设置不会自动共享给其他 Google 账号。</p>
+      <p>请参阅<a href="#chrome-sync">Chrome 设置的保存与同步</a>和<a href="#public-documentation-website">公开文档网站的信息处理</a>。</p>
     </div>
 
     <div class="notice-box">
       <p>本简体中文版仅供参考。如与日文版内容存在不一致，以日文版为准。</p>
     </div>
 
-    <h2>目录</h2>
+    <p><a class="demo-video-toc-link" href="#toc-title">查看目录</a></p>
+
+    <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+      <h2 id="demo-video-title">应用介绍视频</h2>
+      <p>本视频介绍 Gazou Mimamori 的用途、安装方式和使用方法。</p>
+      <p>本视频为日语版。YouTube 可能提供字幕或翻译功能。</p>
+      <div id="demo-video-connection">
+        <p>只有在您选择显示视频后才会加载播放器。显示时会连接 YouTube 及相关服务，可能发送您的 IP 地址、浏览器信息等，也可能使用 Cookie 或类似技术。</p>
+        <p>视频使用 YouTube 的增强隐私模式嵌入。</p>
+        <p>详见<a href="#youtube-embedded-video">隐私政策</a>与 <a href="https://policies.google.com/privacy?hl=zh-CN" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a>。</p>
+        <p>播放器在您按下按钮后才会连接 YouTube。</p>
+      </div>
+      <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>同意并显示视频</button>
+      <button type="button" data-demo-video-hide hidden>关闭视频</button>
+      <div data-demo-video-player></div>
+      <div role="status"></div>
+      <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">在 YouTube 上观看（在新标签页打开）</a></p>
+      <p>视频不会自动播放。播放器显示后，请按播放按钮。</p>
+      <p>视频中的界面或操作可能与当前版本略有不同。</p>
+      <p>您可以直接通过文字和图片了解扩展程序的用法，无需观看视频。</p>
+    </section>
+
+    <h2 id="toc-title" tabindex="-1">目录</h2>
     <ul>
+      <li><a href="#demo-video">应用介绍视频</a></li>
       <li><a href="#introduction">1. 前言</a></li>
       <li><a href="#information_we_collect">2. 我们处理的信息</a></li>
       <li><a href="#information_not_collect">3. 我们不会收集的信息</a></li>
-      <li><a href="#how_information_is_processed">4. 信息的处理方式</a></li>
-      <li><a href="#information_provision_to_third_parties">5. 向第三方提供信息</a></li>
+      <li><a href="#how_information_is_processed">4. 信息的处理方式</a>
+        <ul>
+          <li><a href="#chrome-sync">Chrome 设置的保存与同步</a></li>
+          <li><a href="#diagnostic-logs">浏览器开发者控制台的诊断日志</a></li>
+        </ul>
+      </li>
+      <li><a href="#information_provision_to_third_parties">5. 向第三方提供信息</a>
+        <ul>
+          <li><a href="#limited-use">遵守 Chrome 应用商店用户数据政策</a></li>
+        </ul>
+      </li>
+      <li><a href="#public-documentation-website">公开文档网站的信息处理</a>
+        <ul>
+          <li><a href="#github-pages">通过 GitHub Pages 发布文档</a></li>
+          <li><a href="#youtube-embedded-video">公开文档网站上的 YouTube 嵌入视频</a></li>
+        </ul>
+      </li>
       <li><a href="#authority_to_use">6. 使用的权限</a></li>
       <li><a href="#security">7. 安全性</a></li>
       <li><a href="#childrens_privacy">8. 儿童隐私</a></li>
@@ -295,12 +338,12 @@
 
     <h2 id="introduction">1. 前言</h2>
     <p>「がぞうみまもり | Xセンシティブ画像フィルター」（以下简称“本扩展程序”）是一款 Chrome 扩展程序，用于在用户的浏览器内判断 X（原 Twitter）时间线和私信中可能令人不适或含有露骨内容的图片，并根据需要将其隐藏。</p>
-    <p>本页面说明本扩展程序会处理哪些信息，以及这些信息会如何被处理。</p>
+    <p>本页说明扩展程序会处理哪些信息、如何处理，以及公开文档网站上的信息处理方式。</p>
     <p>关于本扩展程序的功能概要，请参阅 <a href="../gazou_mimamori_overview.pdf" target="_blank" rel="noopener">📖 がぞうみまもり 介绍资料（PDF）</a>。</p>
     <p>关于使用方法，请参阅 <a href="./manual.html" target="_blank" rel="noopener">📖 使用手册</a>。</p>
 
     <h2 id="information_we_collect">2. 我们处理的信息</h2>
-    <p>本扩展程序会处理以下信息。</p>
+    <p>扩展程序处理以下信息。</p>
     <table>
       <tr>
         <th>信息类型</th>
@@ -309,39 +352,86 @@
       </tr>
       <tr>
         <td>X 上显示的图片数据</td>
-        <td>用于判断图片是否可能令人不适或含有露骨内容；仅在浏览器内处理</td>
+        <td>在浏览器内判定图片</td>
         <td>无</td>
       </tr>
       <tr>
-        <td>扩展程序设置<br>（启用/停用状态、灵敏度阈值和显示语言）</td>
-        <td>保存到 Chrome 的同步存储中</td>
+        <td>图片网址及标识符</td>
+        <td>获取图片、识别判定对象及控制显示</td>
+        <td>会向图片来源发出请求，不会向外部分析服务发送。</td>
+      </tr>
+      <tr>
+        <td>判定结果与分数</td>
+        <td>拦截图片及控制显示</td>
         <td>无</td>
+      </tr>
+      <tr>
+        <td>设置（启用或停用、灵敏度阈值、显示语言）</td>
+        <td>通过 Chrome 的 <code>storage.sync</code> 保存</td>
+        <td>可能通过 Chrome 同步。</td>
       </tr>
     </table>
 
     <h2 id="information_not_collect">3. 我们不会收集的信息</h2>
-    <p>本扩展程序不会收集、记录或发送以下信息。</p>
+    <p>扩展程序没有供开发者自行收集或保存下列信息的功能。</p>
     <ul class="warn-list">
-      <li>姓名、电子邮件地址、住址等可识别个人身份的信息</li>
-      <li>X 账号信息或登录凭据</li>
-      <li>浏览历史、帖子内容或私信内容</li>
-      <li>经过判断的图片数据本身</li>
-      <li>判断结果、分数或相关日志</li>
+      <li>姓名、电子邮件地址、住址等个人身份信息</li>
+      <li>X 账号及登录信息</li>
+      <li>浏览记录</li>
+      <li>X 帖子及私信的文字内容</li>
+      <li>已判定的图片数据本身</li>
+      <li>判定结果与分数等历史记录</li>
     </ul>
+    <p>扩展程序仅在运行所需范围内于浏览器中处理图片数据和判定结果等信息。私信中的图片附件属于判定对象。</p>
 
     <h2 id="how_information_is_processed">4. 信息的处理方式</h2>
-    <p>本扩展程序的所有处理都在用户的浏览器（Chrome）内完成。</p>
+    <h3>在浏览器内判定图片</h3>
+    <p>图片判定完全在您的 Chrome 浏览器内完成。</p>
     <ul>
-      <li>图片判断通过浏览器内的 Offscreen Document API 执行</li>
-      <li>AI 模型（NSFWJS / TensorFlow.js）会加载到浏览器内，并在本地进行推理</li>
-      <li>不会使用外部 API 或外部服务器进行图片处理或图片判断</li>
-      <li>判断结果仅用于控制屏幕显示，不会被保存或发送</li>
-      <li>图片本身、判断结果、分数和浏览历史不会保存或发送到开发者服务器</li>
-      <li>设置值（启用/停用状态、灵敏度和显示语言）会保存到 Chrome 的 <code>storage.sync</code></li>
+      <li>判定在浏览器内的 Offscreen Document 中执行。</li>
+      <li>扩展程序加载内置的 AI 模型（NSFWJS / TensorFlow.js）并在本地执行推理。</li>
+      <li>需要获取图片时，扩展程序可能连接到图片来源。</li>
+      <li>判定结果在浏览器内用于拦截图片、控制显示及检查运行情况。</li>
+      <li>扩展程序没有向外部 AI 判定服务或开发者服务器发送图片数据或判定结果的机制。</li>
     </ul>
 
+    <h3 id="chrome-sync">Chrome 设置的保存与同步</h3>
+    <p>扩展程序设置（启用或停用、灵敏度阈值、显示语言）保存在 Chrome 的 <code>storage.sync</code> 中。</p>
+    <p>视 Chrome 的登录状态和同步设置而定，Google 提供的 Chrome 同步功能可能将设置同步到您已登录的其他兼容 Chrome 环境，例如使用同一 Google 账号的另一台兼容电脑。</p>
+    <p>关闭 Chrome 设置同步后，设置不会同步到其他 Chrome 环境。设置不会自动共享给其他 Google 账号。</p>
+    <p>开发者不会通过自有服务器收集或管理设置。设置同步不包含图片数据、图片网址、判定结果或分数等。</p>
+    <p>请参阅 <a href="https://developer.chrome.com/docs/extensions/reference/api/storage" target="_blank" rel="noopener noreferrer">Chrome Storage API</a> 和 <a href="https://policies.google.com/privacy?hl=zh-CN" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a>。</p>
+
+    <h3 id="diagnostic-logs">浏览器开发者控制台的诊断日志</h3>
+    <p>扩展程序可能在浏览器开发者控制台输出诊断信息，以检查运行状态及排查问题。</p>
+    <p>诊断信息可能包含设置、部分图片网址、图片标识符、判定分数、处理状态及错误信息。</p>
+    <p>诊断信息输出到浏览器控制台。扩展程序不会将日志发送给开发者服务器或外部分析服务，也不会自行持久保存日志。</p>
+
     <h2 id="information_provision_to_third_parties">5. 向第三方提供信息</h2>
-    <p>本扩展程序不会向任何第三方提供、出售或共享信息。</p>
+    <p>扩展程序没有向第三方服务器发送图片数据或判定结果的机制。开发者不会收集、出售这些信息，也不会向第三方提供。</p>
+    <p>请参阅 <a href="#chrome-sync">Chrome 内置的设置同步</a>和<a href="#public-documentation-website">公开文档网站与第三方服务的连接</a>。</p>
+
+    <h3 id="limited-use">遵守 Chrome 应用商店用户数据政策</h3>
+    <p>扩展程序对用户数据的处理符合 Chrome 应用商店的用户数据政策，包括有限使用（Limited Use）要求。</p>
+    <p><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer">Chrome 应用商店有限使用要求</a></p>
+
+    <h2 id="public-documentation-website">公开文档网站的信息处理</h2>
+
+    <h3 id="github-pages">通过 GitHub Pages 发布文档</h3>
+    <p>扩展程序的隐私政策、操作手册等公开文档由 GitHub 提供的 GitHub Pages 托管。</p>
+    <p>据 GitHub 官方说明，访问 GitHub Pages 网站时，无论是否登录 GitHub，访客的 IP 地址都会出于安全目的被记录和保存。</p>
+    <p>这些信息由 GitHub 处理。请参阅 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">GitHub Pages 官方说明</a>和 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub 隐私声明</a>。</p>
+
+    <h3 id="youtube-embedded-video">公开文档网站上的 YouTube 嵌入视频</h3>
+    <p>本站的隐私政策和操作手册使用 YouTube 的增强隐私模式嵌入应用介绍视频。</p>
+    <p>仅浏览页面不会加载嵌入式播放器。只有在您选择显示视频后，播放器才会加载并连接 YouTube 及相关服务。</p>
+    <p>此连接可能向 YouTube 及相关服务发送 IP 地址、浏览器或设备信息、来源页面信息等。显示或观看视频时，第三方可能使用 Cookie 或类似技术。</p>
+    <p>请参阅 <a href="https://policies.google.com/privacy?hl=zh-CN" target="_blank" rel="noopener noreferrer">Google 隐私权政策</a>和 <a href="https://www.youtube.com/t/terms?hl=zh-CN" target="_blank" rel="noopener noreferrer">YouTube 服务条款</a>。</p>
+    <p>视频不会自动播放。您可以通过文字和图片了解扩展程序用法，无需观看视频。</p>
+    <p>关闭视频会移除播放器，但不会删除已发送给 YouTube 及相关服务的信息或第三方已保存的 Cookie 等。</p>
+    <p>选择直接链接会前往 YouTube 网站。</p>
+    <p>本站不会通过嵌入视频自行收集或保存个人观看记录，也不会持久保存显示视频的同意状态。本次视频发布未添加自行运营的分析或跟踪功能。</p>
+    <p>视频属于公开文档，不改变扩展程序本身对图片数据、判定结果、分数或设置等信息的处理方式。</p>
 
     <h2 id="authority_to_use">6. 使用的权限</h2>
     <p>本扩展程序请求的 Chrome 权限及其使用理由如下。</p>

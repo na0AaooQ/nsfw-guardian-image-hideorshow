@@ -543,6 +543,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -567,17 +569,43 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり | <span class="ltr">Xセンシティブ画像フィルター</span></div>
     <h1>دليل الاستخدام</h1>
-    <div class="updated">آخر تحديث: 30 سبتمبر 2026 / الإصدار المدعوم: v2.2.1</div>
+    <div class="updated">آخر تحديث: 20 ديسمبر 2026 / الإصدار المدعوم: v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 لا ترسل إضافة Google Chrome هذه بيانات الصور أو معلوماتك الشخصية إلى أي خادم خارجي. تكتمل جميع المعالجة داخل متصفحك. يمكن استخدام الإضافة مجانا.</p>
+    <p>📌 تصنّف هذه الإضافة المجانية لمتصفح Google Chrome الصور بالكامل داخل المتصفح. ولا ترسل بيانات الصور أو نتائج التصنيف إلى خوادم خارجية.</p>
+    <p>قد تزامن ميزة المزامنة في Chrome إعدادات الإضافة مع بيئات Chrome متوافقة أخرى تستخدم حساب Google نفسه.</p>
+    <p>لا تُشارك الإعدادات تلقائيًا مع حسابات Google الأخرى.</p>
+    <p>راجِع <a href="./privacy-policy.html">سياسة الخصوصية</a> لمعرفة كيفية حفظ الإعدادات ومزامنتها ومعالجة المعلومات في موقع الوثائق العامة.</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">عرض جدول المحتويات</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">فيديو تعريفي بالتطبيق</h2>
+    <p>يشرح هذا الفيديو الغرض من Gazou Mimamori وطريقة تثبيته واستخدامه.</p>
+    <p>الفيديو باللغة اليابانية. قد تتوفر على YouTube ترجمات نصية أو ميزات للترجمة.</p>
+    <div id="demo-video-connection">
+      <p>لا يُحمَّل مشغّل الفيديو إلا عندما تختار عرضه. عند عرضه يتصل بـ YouTube والخدمات المرتبطة به، وقد تُرسل معلومات مثل عنوان IP وبيانات المتصفح. وقد تُستخدم أيضًا ملفات تعريف الارتباط أو تقنيات مشابهة.</p>
+      <p>الفيديو مضمّن باستخدام وضع الخصوصية المحسّن في YouTube.</p>
+      <p>للتفاصيل، يُرجى الاطّلاع على <a href="./privacy-policy.html#youtube-embedded-video">سياسة الخصوصية</a> و<a href="https://policies.google.com/privacy?hl=ar" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>.</p>
+      <p>لا يتصل المشغّل بـ YouTube إلا بعد الضغط على الزر.</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>الموافقة وعرض الفيديو</button>
+    <button type="button" data-demo-video-hide hidden>إغلاق الفيديو</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">المشاهدة على YouTube (يُفتح في علامة تبويب جديدة)</a></p>
+    <p>لا يبدأ الفيديو تلقائيًا. بعد ظهور المشغّل، اضغط على زر التشغيل للمشاهدة.</p>
+    <p>قد تختلف بعض الشاشات أو الخطوات المعروضة في الفيديو عن الإصدار الحالي.</p>
+    <p>يمكنك معرفة طريقة استخدام الإضافة من النصوص والصور دون مشاهدة الفيديو.</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>جدول المحتويات</h2>
+  <h2 id="toc-title" tabindex="-1">جدول المحتويات</h2>
   <ul>
+    <li><a href="#demo-video">فيديو تعريفي بالتطبيق</a></li>
     <li><a href="#introduction">1. مقدمة</a></li>
     <li><a href="#install">2. طريقة تثبيت إضافة Chrome</a></li>
     <li><a href="#sensitivity">3. عتبة حساسية حظر الصور</a></li>

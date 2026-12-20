@@ -491,6 +491,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -515,17 +517,43 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり | Xセンシティブ画像フィルター</div>
     <h1>Hướng dẫn sử dụng</h1>
-    <div class="updated">Cập nhật lần cuối: ngày 30 tháng 9 năm 2026 / Phiên bản được hỗ trợ: v2.2.1</div>
+    <div class="updated">Cập nhật lần cuối: ngày 20 tháng 12 năm 2026 / Phiên bản được hỗ trợ: v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 Tiện ích mở rộng Google Chrome này không gửi dữ liệu hình ảnh hoặc thông tin cá nhân của bạn đến bất kỳ máy chủ bên ngoài nào. Mọi quá trình xử lý đều được hoàn tất trong trình duyệt bạn đang sử dụng. Bạn có thể sử dụng miễn phí tính năng này.</p>
+    <p>📌 Tiện ích Google Chrome miễn phí này phân loại hình ảnh hoàn toàn trong trình duyệt. Tiện ích không gửi dữ liệu hình ảnh hoặc kết quả phân loại đến máy chủ bên ngoài.</p>
+    <p>Tính năng đồng bộ của Chrome có thể đồng bộ các tùy chọn với những môi trường Chrome tương thích khác dùng cùng Tài khoản Google.</p>
+    <p>Các tùy chọn không tự động được chia sẻ với Tài khoản Google khác.</p>
+    <p>Xem <a href="./privacy-policy.html">Chính sách quyền riêng tư</a> để biết cách lưu, đồng bộ tùy chọn và xử lý thông tin trên trang tài liệu công khai.</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">Xem mục lục</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">Video giới thiệu ứng dụng</h2>
+    <p>Video giới thiệu mục đích, cách cài đặt và cách sử dụng Gazou Mimamori.</p>
+    <p>Video bằng tiếng Nhật. Bạn có thể sử dụng phụ đề hoặc tính năng dịch của YouTube nếu có.</p>
+    <div id="demo-video-connection">
+      <p>Trình phát chỉ được tải khi bạn chọn hiển thị video. Khi đó, trình phát kết nối với YouTube và các dịch vụ liên quan, có thể gửi địa chỉ IP, thông tin trình duyệt và các thông tin khác. Cookie hoặc công nghệ tương tự cũng có thể được sử dụng.</p>
+      <p>Video được nhúng bằng chế độ tăng cường quyền riêng tư của YouTube.</p>
+      <p>Xem <a href="./privacy-policy.html#youtube-embedded-video">Chính sách quyền riêng tư</a> và <a href="https://policies.google.com/privacy?hl=vi" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a> để biết chi tiết.</p>
+      <p>Trình phát chỉ kết nối với YouTube sau khi bạn nhấn nút.</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>Đồng ý và hiển thị video</button>
+    <button type="button" data-demo-video-hide hidden>Đóng video</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">Xem trên YouTube (mở trong thẻ mới)</a></p>
+    <p>Video không tự động phát. Khi trình phát xuất hiện, hãy nhấn nút phát để xem.</p>
+    <p>Một số màn hình hoặc thao tác trong video có thể khác so với phiên bản hiện tại.</p>
+    <p>Bạn có thể tìm hiểu cách dùng tiện ích qua bài viết và hình ảnh mà không cần xem video.</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>Mục lục</h2>
+  <h2 id="toc-title" tabindex="-1">Mục lục</h2>
   <ul>
+    <li><a href="#demo-video">Video giới thiệu ứng dụng</a></li>
     <li><a href="#introduction">1. Giới thiệu</a></li>
     <li><a href="#install">2. Cách cài đặt tiện ích mở rộng Chrome</a></li>
     <li><a href="#sensitivity">3. Về độ nhạy chặn hình ảnh (ngưỡng)</a></li>

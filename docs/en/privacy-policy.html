@@ -244,6 +244,8 @@
       h1 { font-size: 22px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
   <div class="container">
@@ -253,7 +255,7 @@
       <select aria-label="Select language" onchange="if (this.value) window.location.href = this.value;">
         <option value="../privacy-policy.html">日本語</option>
         <option value="./privacy-policy.html" selected>English</option>
-      <option value="./es/privacy-policy.html">Español</option>
+        <option value="../es/privacy-policy.html">Español</option>
         <option value="../hi/privacy-policy.html">हिन्दी</option>
         <option value="../ko/privacy-policy.html">한국어</option>
         <option value="../zh-Hans/privacy-policy.html">简体中文</option>
@@ -267,24 +269,65 @@
     <div class="header">
       <div class="product-name">🛡️ Gazou Mimamori | Sensitive image filter for X</div>
       <h1>Privacy Policy</h1>
-      <div class="updated">Last updated: July 2, 2026</div>
+      <div class="updated">Last updated: December 20, 2026</div>
     </div>
 
     <div class="summary-box">
-      <p>📌 This Google Chrome extension never sends your image data or personal information to any external server. All processing is completed inside your browser. The extension is free to use.</p>
+      <p>📌 This free Google Chrome extension classifies images entirely in your browser. It does not send image data or classification results to external servers.</p>
+      <p>Chrome sync may make the extension’s settings available in other compatible Chrome environments where you use the same Google Account.</p>
+      <p>Settings are not automatically shared with other Google Accounts.</p>
+      <p>See <a href="#chrome-sync">Chrome settings storage and sync</a> and <a href="#public-documentation-website">Data handling on the public documentation website</a> for details.</p>
     </div>
 
     <div class="notice-box">
       <p>This English version is provided for reference. In case of any inconsistency between the Japanese version and this English version, the Japanese version shall prevail.</p>
     </div>
 
-    <h2>Table of Contents</h2>
+    <p><a class="demo-video-toc-link" href="#toc-title">View contents</a></p>
+
+    <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+      <h2 id="demo-video-title">App Introduction Video</h2>
+      <p>This video explains what Gazou Mimamori does, how to install it, and how to use it.</p>
+      <p>The video is in Japanese. YouTube captions or translation features may be available.</p>
+      <div id="demo-video-connection">
+        <p>The video player loads only if you choose to show it. Showing it connects to YouTube and related services and may send information such as your IP address and browser details. Cookies or similar technologies may also be used.</p>
+        <p>The video is embedded using YouTube’s Privacy Enhanced Mode.</p>
+        <p>See the <a href="#youtube-embedded-video">Privacy Policy</a> and <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> for details.</p>
+        <p>The video player only connects to YouTube after you select the button.</p>
+      </div>
+      <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>Agree and show video</button>
+      <button type="button" data-demo-video-hide hidden>Hide video</button>
+      <div data-demo-video-player></div>
+      <div role="status"></div>
+      <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">Watch on YouTube (opens in a new tab)</a></p>
+      <p>The video does not autoplay. To watch it, press Play in the YouTube player after it appears.</p>
+      <p>Some screens and steps shown in the video may differ from the current version.</p>
+      <p>You can learn how to use the extension from the text and images without watching the video.</p>
+    </section>
+
+    <h2 id="toc-title" tabindex="-1">Table of Contents</h2>
     <ul>
+      <li><a href="#demo-video">App Introduction Video</a></li>
       <li><a href="#introduction">1. Introduction</a></li>
       <li><a href="#information_we_collect">2. Information We Collect</a></li>
       <li><a href="#information_not_collect">3. Information We Do Not Collect</a></li>
-      <li><a href="#how_information_is_processed">4. How Information Is Processed</a></li>
-      <li><a href="#information_provision_to_third_parties">5. Disclosure to Third Parties</a></li>
+      <li><a href="#how_information_is_processed">4. How Information Is Processed</a>
+        <ul>
+          <li><a href="#chrome-sync">Chrome settings storage and sync</a></li>
+          <li><a href="#diagnostic-logs">Diagnostic logs in the browser developer console</a></li>
+        </ul>
+      </li>
+      <li><a href="#information_provision_to_third_parties">5. Disclosure to Third Parties</a>
+        <ul>
+          <li><a href="#limited-use">Compliance with the Chrome Web Store User Data Policy</a></li>
+        </ul>
+      </li>
+      <li><a href="#public-documentation-website">Data handling on the public documentation website</a>
+        <ul>
+          <li><a href="#github-pages">Hosting with GitHub Pages</a></li>
+          <li><a href="#youtube-embedded-video">Embedded YouTube video on the public documentation website</a></li>
+        </ul>
+      </li>
       <li><a href="#authority_to_use">6. Permissions Used</a></li>
       <li><a href="#security">7. Security</a></li>
       <li><a href="#childrens_privacy">8. Children’s Privacy</a></li>
@@ -295,12 +338,12 @@
 
     <h2 id="introduction">1. Introduction</h2>
     <p>“Gazou Mimamori | Sensitive image filter for X” (the “Extension”) is a Chrome extension that automatically detects and blocks uncomfortable or explicit images displayed in your X (formerly Twitter) timeline and direct messages.</p>
-    <p>This page explains what information the Extension handles and how that information is treated.</p>
+    <p>This page explains what information the extension handles, how it handles that information, and how information is handled on its public documentation website.</p>
     <p>For an overview of the Extension, please see the <a href="../gazou_mimamori_overview.pdf" target="_blank" rel="noopener">📖 Gazou Mimamori overview PDF</a>.</p>
     <p>For instructions on how to use the Extension, please see the <a href="./manual.html" target="_blank" rel="noopener">📖 User Manual</a>.</p>
 
     <h2 id="information_we_collect">2. Information We Collect</h2>
-    <p>The Extension collects and processes the following information.</p>
+    <p>The extension processes the following information.</p>
     <table>
       <tr>
         <th>Type of information</th>
@@ -308,38 +351,87 @@
         <th>External transmission</th>
       </tr>
       <tr>
-        <td>Image data displayed on X</td>
-        <td>To determine whether an image is uncomfortable or explicit, processed only inside your browser</td>
+        <td>Image data shown on X</td>
+        <td>Image classification in the browser</td>
         <td>None</td>
       </tr>
       <tr>
-        <td>Extension settings<br>(enabled/disabled status, sensitivity threshold, and display language)</td>
-        <td>Saved in Chrome local synced storage</td>
+        <td>Image URLs and identifiers</td>
+        <td>Fetching images, identifying images to classify, and controlling their display</td>
+        <td>Requests are sent to the image source. No data is sent to external analytics services.</td>
+      </tr>
+      <tr>
+        <td>Classification results and scores</td>
+        <td>Blocking images and controlling their display</td>
         <td>None</td>
+      </tr>
+      <tr>
+        <td>Settings (enabled or disabled, sensitivity threshold, and display language)</td>
+        <td>Saved using Chrome’s <code>storage.sync</code></td>
+        <td>May be synced by Chrome.</td>
       </tr>
     </table>
 
     <h2 id="information_not_collect">3. Information We Do Not Collect</h2>
-    <p>The Extension does not collect, record, or transmit the following information.</p>
+    <p>The extension has no mechanism for the developer to independently collect or store the following information.</p>
     <ul class="warn-list">
-      <li>Information that can identify you personally, such as your name, email address, or home address</li>
-      <li>Your X account information or login credentials</li>
-      <li>Your browsing history, post content, or direct message content</li>
-      <li>The image data itself after judgment</li>
-      <li>Logs of judgment results or scores</li>
+      <li>Personally identifying information such as names, email addresses, or postal addresses</li>
+      <li>X account information or login credentials</li>
+      <li>Browsing history</li>
+      <li>Text of X posts and direct messages</li>
+      <li>The classified image data itself</li>
+      <li>A history of classification results or scores</li>
     </ul>
+    <p>The extension processes image data and classification results in the browser as needed to operate. Images attached to direct messages are eligible for classification.</p>
 
     <h2 id="how_information_is_processed">4. How Information Is Processed</h2>
-    <p>All processing by the Extension is completed inside your browser (Chrome).</p>
+    <h3>Image classification in the browser</h3>
+    <p>Image classification takes place entirely in your Chrome browser.</p>
     <ul>
-      <li>Image judgment runs in the browser using the Offscreen Document API</li>
-      <li>The AI model (NSFWJS / TensorFlow.js) is loaded in the browser and performs inference locally</li>
-      <li>Judgment results are used only to control what is displayed on the screen, and are not saved or transmitted</li>
-      <li>Settings (enabled/disabled status, sensitivity, and display language) are saved in Chrome <code>storage.sync</code></li>
+      <li>Classification runs in an Offscreen Document in the browser.</li>
+      <li>The extension loads its bundled AI model (NSFWJS / TensorFlow.js) and runs inference locally.</li>
+      <li>When an image needs to be fetched, the extension may connect to its source.</li>
+      <li>Classification results are used in the browser to block images, control display, and diagnose operation.</li>
+      <li>The extension has no mechanism for sending image data or classification results to external AI classification services or the developer’s servers.</li>
     </ul>
 
+    <h3 id="chrome-sync">Chrome settings storage and sync</h3>
+    <p>The extension stores its settings (enabled or disabled, sensitivity threshold, and display language) in Chrome’s built-in <code>storage.sync</code>.</p>
+    <p>Depending on your Chrome sign-in and sync settings, Google’s Chrome sync may make these settings available in other compatible Chrome environments where you are signed in. For example, they may be available on another compatible desktop computer using the same Google Account.</p>
+    <p>If Chrome settings sync is disabled, settings are not synced to other Chrome environments. They are not automatically shared with other Google Accounts.</p>
+    <p>The developer does not collect or manage settings on a separate server. Image data, image URLs, classification results, and scores are outside the scope of the extension’s settings sync.</p>
+    <p>See the <a href="https://developer.chrome.com/docs/extensions/reference/api/storage" target="_blank" rel="noopener noreferrer">Chrome Storage API</a> and <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+
+    <h3 id="diagnostic-logs">Diagnostic logs in the browser developer console</h3>
+    <p>The extension may write diagnostic information to the browser’s developer console to check operation and investigate problems.</p>
+    <p>This information may include settings, portions of image URLs, image identifiers, classification scores, processing status, and errors.</p>
+    <p>These diagnostics are written to the browser console. The extension does not send diagnostic logs to the developer’s servers or external analytics services or independently store them persistently.</p>
+
     <h2 id="information_provision_to_third_parties">5. Disclosure to Third Parties</h2>
-    <p>The Extension does not provide, sell, or share information with any third party.</p>
+    <p>The extension has no mechanism for sending image data or classification results to third-party servers. The developer does not collect, sell, or disclose this information to third parties.</p>
+    <p>See the sections on <a href="#chrome-sync">Chrome’s built-in settings sync</a> and <a href="#public-documentation-website">third-party connections on the public documentation website</a>.</p>
+
+    <h3 id="limited-use">Compliance with the Chrome Web Store User Data Policy</h3>
+    <p>The extension’s handling of user data complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+    <p><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer">Chrome Web Store Limited Use requirements</a></p>
+
+    <h2 id="public-documentation-website">Data handling on the public documentation website</h2>
+
+    <h3 id="github-pages">Hosting with GitHub Pages</h3>
+    <p>Public documentation, including the extension’s Privacy Policy and User Manual, is hosted on GitHub Pages, a service provided by GitHub.</p>
+    <p>According to GitHub, when you visit a GitHub Pages site, GitHub logs and stores your IP address for security purposes, whether or not you are signed in.</p>
+    <p>GitHub handles this information. See the <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">GitHub Pages documentation</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub General Privacy Statement</a>.</p>
+
+    <h3 id="youtube-embedded-video">Embedded YouTube video on the public documentation website</h3>
+    <p>The Privacy Policy and User Manual on this website include an app introduction video embedded using YouTube’s Privacy Enhanced Mode.</p>
+    <p>Visiting the page alone does not load the embedded player. The player loads and connects to YouTube and related services only when you choose to show it.</p>
+    <p>This connection may send information such as your IP address, browser or device details, and referrer information to YouTube and related services. Third parties may use cookies or similar technologies when you show or watch the video.</p>
+    <p>See the <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and <a href="https://www.youtube.com/t/terms?hl=en" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a> for details.</p>
+    <p>The video does not autoplay. You can learn to use the extension from the text and images without watching the video.</p>
+    <p>Closing the video removes the player. It does not erase information already sent to YouTube or related services or cookies stored by third parties.</p>
+    <p>Selecting the direct YouTube link takes you to the YouTube website.</p>
+    <p>This site does not independently collect or store individual viewing histories through the embed or persist your choice to show the video. No independent analytics or tracking were added for the video.</p>
+    <p>This video is part of the public documentation website. It does not change how the extension itself handles image data, classification results, scores, or settings.</p>
 
     <h2 id="authority_to_use">6. Permissions Used</h2>
     <p>The Chrome permissions requested by the Extension and the reasons for using them are as follows.</p>

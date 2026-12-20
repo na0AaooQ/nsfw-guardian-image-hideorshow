@@ -491,6 +491,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -515,17 +517,43 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり (Gazou Mimamori) | X संवेदनशील इमेज फिल्टर</div>
     <h1>उपयोगकर्ता मैनुअल</h1>
-    <div class="updated">अंतिम अपडेट: 30 सितंबर 2026 / समर्थित संस्करण: v2.2.1</div>
+    <div class="updated">अंतिम अपडेट: 20 दिसंबर 2026 / समर्थित संस्करण: v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 यह Google Chrome एक्सटेंशन आपकी इमेज का डेटा या व्यक्तिगत जानकारी किसी भी बाहरी सर्वर पर नहीं भेजता। सारी प्रक्रिया आपके ब्राउज़र के अंदर ही पूरी होती है। यह एक्सटेंशन मुफ्त में उपयोग किया जा सकता है।</p>
+    <p>📌 यह मुफ़्त Google Chrome एक्सटेंशन इमेज का वर्गीकरण पूरी तरह आपके ब्राउज़र में करता है। यह इमेज डेटा या वर्गीकरण के नतीजे बाहरी सर्वर पर नहीं भेजता।</p>
+    <p>Chrome की सिंक सुविधा सेटिंग को उसी Google खाते से इस्तेमाल किए जाने वाले दूसरे संगत Chrome परिवेशों में सिंक कर सकती है।</p>
+    <p>सेटिंग अपने आप दूसरे Google खातों से शेयर नहीं होतीं।</p>
+    <p>सेटिंग सहेजने और सिंक करने के साथ ही सार्वजनिक दस्तावेज़ वेबसाइट पर जानकारी के इस्तेमाल के लिए <a href="./privacy-policy.html">निजता नीति</a> देखें।</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">विषय सूची देखें</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">ऐप परिचय वीडियो</h2>
+    <p>इस वीडियो में Gazou Mimamori का उद्देश्य, उसे इंस्टॉल करने का तरीका और उसका उपयोग बताया गया है।</p>
+    <p>यह वीडियो जापानी में है। YouTube पर सबटाइटल या अनुवाद की सुविधा उपलब्ध हो सकती है।</p>
+    <div id="demo-video-connection">
+      <p>वीडियो प्लेयर तभी लोड होता है जब आप उसे दिखाने का विकल्प चुनते हैं। उसे दिखाने पर YouTube और संबंधित सेवाओं से कनेक्शन बनता है और आपका IP पता, ब्राउज़र की जानकारी आदि भेजी जा सकती है। कुकी या ऐसी ही तकनीकें भी इस्तेमाल की जा सकती हैं।</p>
+      <p>वीडियो YouTube के बेहतर निजता मोड में एम्बेड किया गया है।</p>
+      <p>ज़्यादा जानकारी के लिए <a href="./privacy-policy.html#youtube-embedded-video">निजता नीति</a> और <a href="https://policies.google.com/privacy?hl=hi" target="_blank" rel="noopener noreferrer">Google की निजता नीति</a> देखें।</p>
+      <p>बटन दबाने के बाद ही वीडियो प्लेयर YouTube से कनेक्ट होता है।</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>सहमति दें और वीडियो दिखाएँ</button>
+    <button type="button" data-demo-video-hide hidden>वीडियो बंद करें</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">YouTube पर देखें (नए टैब में खुलेगा)</a></p>
+    <p>वीडियो अपने आप नहीं चलता। प्लेयर दिखने के बाद चलाने का बटन दबाएँ।</p>
+    <p>वीडियो में दिखने वाली कुछ स्क्रीन और चरण मौजूदा वर्शन से अलग हो सकते हैं।</p>
+    <p>वीडियो देखे बिना भी आप टेक्स्ट और चित्रों से एक्सटेंशन का उपयोग सीख सकते हैं।</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>विषय सूची</h2>
+  <h2 id="toc-title" tabindex="-1">विषय सूची</h2>
   <ul>
+    <li><a href="#demo-video">ऐप परिचय वीडियो</a></li>
     <li><a href="#introduction">1. परिचय</a></li>
     <li><a href="#install">2. Chrome एक्सटेंशन इंस्टॉल करने का तरीका</a></li>
     <li><a href="#sensitivity">3. इमेज ब्लॉकिंग संवेदनशीलता सीमा</a></li>

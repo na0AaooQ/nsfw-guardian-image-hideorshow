@@ -244,6 +244,8 @@
       h1 { font-size: 22px; }
     }
   </style>
+  <link rel="stylesheet" href="../assets/css/demo-video.css">
+  <script src="../assets/js/demo-video.js" defer></script>
 </head>
 <body>
   <div class="container">
@@ -267,24 +269,65 @@
     <div class="header">
       <div class="product-name">🛡️ がぞうみまもり | Xセンシティブ画像フィルター</div>
       <h1>Chính sách quyền riêng tư</h1>
-      <div class="updated">Cập nhật lần cuối: ngày 12 tháng 8 năm 2026</div>
+      <div class="updated">Cập nhật lần cuối: ngày 20 tháng 12 năm 2026</div>
     </div>
 
     <div class="summary-box">
-      <p>📌 Tiện ích mở rộng Google Chrome này không gửi dữ liệu hình ảnh hoặc thông tin cá nhân của bạn đến bất kỳ máy chủ bên ngoài nào. Mọi quá trình xử lý đều được hoàn tất trong trình duyệt bạn đang sử dụng. Bạn có thể sử dụng miễn phí tính năng này.</p>
+      <p>📌 Tiện ích Google Chrome miễn phí này phân loại hình ảnh hoàn toàn trong trình duyệt. Tiện ích không gửi dữ liệu hình ảnh hoặc kết quả phân loại đến máy chủ bên ngoài.</p>
+      <p>Tính năng đồng bộ của Chrome có thể đồng bộ các tùy chọn với những môi trường Chrome tương thích khác dùng cùng Tài khoản Google.</p>
+      <p>Các tùy chọn không tự động được chia sẻ với Tài khoản Google khác.</p>
+      <p>Xem <a href="#chrome-sync">Lưu và đồng bộ tùy chọn bằng Chrome</a> và <a href="#public-documentation-website">Xử lý thông tin trên trang tài liệu công khai</a>.</p>
     </div>
 
     <div class="notice-box">
       <p>Phiên bản tiếng Việt này chỉ được cung cấp để tham khảo. Nếu có bất kỳ điểm không nhất quán nào giữa phiên bản tiếng Nhật và phiên bản tiếng Việt này, phiên bản tiếng Nhật sẽ được ưu tiên.</p>
     </div>
 
-    <h2>Mục lục</h2>
+    <p><a class="demo-video-toc-link" href="#toc-title">Xem mục lục</a></p>
+
+    <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+      <h2 id="demo-video-title">Video giới thiệu ứng dụng</h2>
+      <p>Video giới thiệu mục đích, cách cài đặt và cách sử dụng Gazou Mimamori.</p>
+      <p>Video bằng tiếng Nhật. Bạn có thể sử dụng phụ đề hoặc tính năng dịch của YouTube nếu có.</p>
+      <div id="demo-video-connection">
+        <p>Trình phát chỉ được tải khi bạn chọn hiển thị video. Khi đó, trình phát kết nối với YouTube và các dịch vụ liên quan, có thể gửi địa chỉ IP, thông tin trình duyệt và các thông tin khác. Cookie hoặc công nghệ tương tự cũng có thể được sử dụng.</p>
+        <p>Video được nhúng bằng chế độ tăng cường quyền riêng tư của YouTube.</p>
+        <p>Xem <a href="#youtube-embedded-video">Chính sách quyền riêng tư</a> và <a href="https://policies.google.com/privacy?hl=vi" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a> để biết chi tiết.</p>
+        <p>Trình phát chỉ kết nối với YouTube sau khi bạn nhấn nút.</p>
+      </div>
+      <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>Đồng ý và hiển thị video</button>
+      <button type="button" data-demo-video-hide hidden>Đóng video</button>
+      <div data-demo-video-player></div>
+      <div role="status"></div>
+      <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">Xem trên YouTube (mở trong thẻ mới)</a></p>
+      <p>Video không tự động phát. Khi trình phát xuất hiện, hãy nhấn nút phát để xem.</p>
+      <p>Một số màn hình hoặc thao tác trong video có thể khác so với phiên bản hiện tại.</p>
+      <p>Bạn có thể tìm hiểu cách dùng tiện ích qua bài viết và hình ảnh mà không cần xem video.</p>
+    </section>
+
+    <h2 id="toc-title" tabindex="-1">Mục lục</h2>
     <ul>
+      <li><a href="#demo-video">Video giới thiệu ứng dụng</a></li>
       <li><a href="#introduction">1. Giới thiệu</a></li>
       <li><a href="#information_we_collect">2. Thông tin được thu thập</a></li>
       <li><a href="#information_not_collect">3. Thông tin không được thu thập</a></li>
-      <li><a href="#how_information_is_processed">4. Cách xử lý thông tin</a></li>
-      <li><a href="#information_provision_to_third_parties">5. Cung cấp thông tin cho bên thứ ba</a></li>
+      <li><a href="#how_information_is_processed">4. Cách xử lý thông tin</a>
+        <ul>
+          <li><a href="#chrome-sync">Lưu và đồng bộ tùy chọn bằng Chrome</a></li>
+          <li><a href="#diagnostic-logs">Nhật ký chẩn đoán trong bảng điều khiển dành cho nhà phát triển</a></li>
+        </ul>
+      </li>
+      <li><a href="#information_provision_to_third_parties">5. Cung cấp thông tin cho bên thứ ba</a>
+        <ul>
+          <li><a href="#limited-use">Tuân thủ chính sách dữ liệu người dùng của Cửa hàng Chrome trực tuyến</a></li>
+        </ul>
+      </li>
+      <li><a href="#public-documentation-website">Xử lý thông tin trên trang tài liệu công khai</a>
+        <ul>
+          <li><a href="#github-pages">Xuất bản tài liệu bằng GitHub Pages</a></li>
+          <li><a href="#youtube-embedded-video">Video YouTube nhúng trên trang tài liệu công khai</a></li>
+        </ul>
+      </li>
       <li><a href="#authority_to_use">6. Các quyền được sử dụng</a></li>
       <li><a href="#security">7. Bảo mật</a></li>
       <li><a href="#childrens_privacy">8. Quyền riêng tư của trẻ em</a></li>
@@ -295,12 +338,12 @@
 
     <h2 id="introduction">1. Giới thiệu</h2>
     <p>“がぞうみまもり | Xセンシティブ画像フィルター” (sau đây gọi là “tiện ích mở rộng này”) là tiện ích mở rộng Chrome tự động phát hiện và chặn những hình ảnh gây khó chịu hoặc có nội dung nhạy cảm hiển thị trên dòng thời gian và tin nhắn trực tiếp (DM) của X (trước đây là Twitter).</p>
-    <p>Trang này giải thích loại thông tin mà tiện ích mở rộng này xử lý và cách thông tin đó được xử lý.</p>
+    <p>Trang này giải thích tiện ích xử lý thông tin nào, cách xử lý và cách thông tin được xử lý trên trang tài liệu công khai.</p>
     <p>Để biết tổng quan về các tính năng của tiện ích mở rộng này, <a href="../gazou_mimamori_overview.pdf" target="_blank" rel="noopener">📖 Tài liệu giới thiệu がぞうみまもり (PDF)</a> vui lòng tham khảo.</p>
     <p>Để biết cách sử dụng tiện ích mở rộng này, <a href="./manual.html" target="_blank" rel="noopener">📖 trang Hướng dẫn sử dụng</a>.</p>
 
     <h2 id="information_we_collect">2. Thông tin được thu thập</h2>
-    <p>Thông tin mà tiện ích mở rộng này thu thập và xử lý như sau.</p>
+    <p>Tiện ích xử lý thông tin sau.</p>
     <table>
       <tr>
         <th>Loại thông tin</th>
@@ -309,37 +352,86 @@
       </tr>
       <tr>
         <td>Dữ liệu hình ảnh hiển thị trên X</td>
-        <td>Đánh giá hình ảnh gây khó chịu hoặc có nội dung nhạy cảm (chỉ xử lý trong trình duyệt)</td>
+        <td>Phân loại hình ảnh trong trình duyệt</td>
         <td>Không</td>
       </tr>
       <tr>
-        <td>Giá trị cài đặt của tiện ích<br>(bật/tắt, ngưỡng độ nhạy, ngôn ngữ hiển thị)</td>
-        <td>Được lưu trong bộ nhớ cục bộ của Chrome (đồng bộ hóa)</td>
+        <td>URL và mã định danh hình ảnh</td>
+        <td>Tải hình ảnh, nhận diện hình ảnh cần phân loại và điều khiển hiển thị</td>
+        <td>Có gửi yêu cầu đến nguồn ảnh. Không gửi dữ liệu đến dịch vụ phân tích bên ngoài.</td>
+      </tr>
+      <tr>
+        <td>Kết quả và điểm phân loại</td>
+        <td>Chặn hình ảnh và điều khiển hiển thị</td>
         <td>Không</td>
+      </tr>
+      <tr>
+        <td>Tùy chọn (bật/tắt, ngưỡng độ nhạy và ngôn ngữ hiển thị)</td>
+        <td>Lưu bằng <code>storage.sync</code> của Chrome</td>
+        <td>Có thể được Chrome đồng bộ.</td>
       </tr>
     </table>
 
     <h2 id="information_not_collect">3. Thông tin không được thu thập</h2>
-    <p>Tiện ích mở rộng này không thu thập, ghi lại hoặc gửi các thông tin sau:</p>
+    <p>Tiện ích không có chức năng để nhà phát triển tự thu thập hoặc lưu trữ các thông tin sau.</p>
     <ul class="warn-list">
-      <li>Thông tin có thể nhận dạng cá nhân như họ tên, địa chỉ email và địa chỉ nhà</li>
-      <li>Thông tin tài khoản X và thông tin đăng nhập</li>
-      <li>Lịch sử duyệt web, nội dung bài đăng và nội dung DM</li>
-      <li>Bản thân dữ liệu hình ảnh đã được đánh giá</li>
-      <li>Nhật ký kết quả đánh giá và điểm số</li>
+      <li>Thông tin nhận dạng cá nhân như họ tên, địa chỉ email hoặc địa chỉ nhà</li>
+      <li>Thông tin tài khoản hoặc đăng nhập X</li>
+      <li>Lịch sử duyệt web</li>
+      <li>Nội dung văn bản của bài đăng và tin nhắn trực tiếp trên X</li>
+      <li>Dữ liệu hình ảnh đã phân loại</li>
+      <li>Lịch sử kết quả và điểm phân loại</li>
     </ul>
+    <p>Dữ liệu hình ảnh và kết quả phân loại được xử lý trong trình duyệt ở mức cần thiết cho hoạt động của tiện ích. Hình ảnh đính kèm trong tin nhắn trực tiếp có thể được phân loại.</p>
 
     <h2 id="how_information_is_processed">4. Cách xử lý thông tin</h2>
-    <p>Mọi quá trình xử lý của tiện ích mở rộng này đều được hoàn tất trong trình duyệt bạn đang sử dụng (Chrome).</p>
+    <h3>Phân loại hình ảnh trong trình duyệt</h3>
+    <p>Việc phân loại hình ảnh diễn ra hoàn toàn trong trình duyệt Chrome.</p>
     <ul>
-      <li>Việc đánh giá hình ảnh được thực hiện trên Offscreen Document API trong trình duyệt</li>
-      <li>Mô hình AI (NSFWJS / TensorFlow.js) được tải vào trình duyệt và thực hiện suy luận cục bộ</li>
-      <li>Kết quả đánh giá chỉ được sử dụng để điều khiển việc hiển thị trên màn hình, không được lưu hoặc gửi đi</li>
-      <li>Giá trị cài đặt (bật/tắt, độ nhạy, ngôn ngữ hiển thị) được lưu trong Chrome <code>storage.sync</code></li>
+      <li>Tiện ích phân loại hình ảnh trong Offscreen Document của trình duyệt.</li>
+      <li>Tiện ích tải mô hình AI có sẵn (NSFWJS / TensorFlow.js) và suy luận cục bộ.</li>
+      <li>Khi cần tải hình ảnh, tiện ích có thể kết nối với nguồn ảnh.</li>
+      <li>Kết quả được dùng trong trình duyệt để chặn ảnh, điều khiển hiển thị và kiểm tra hoạt động.</li>
+      <li>Tiện ích không có cơ chế gửi dữ liệu hình ảnh hoặc kết quả đến dịch vụ phân loại AI bên ngoài hoặc máy chủ của nhà phát triển.</li>
     </ul>
 
+    <h3 id="chrome-sync">Lưu và đồng bộ tùy chọn bằng Chrome</h3>
+    <p>Tiện ích lưu tùy chọn (bật/tắt, ngưỡng độ nhạy và ngôn ngữ hiển thị) bằng <code>storage.sync</code> có sẵn trong Chrome.</p>
+    <p>Tùy trạng thái đăng nhập và tùy chọn đồng bộ, tính năng đồng bộ Chrome của Google có thể đồng bộ tùy chọn sang các môi trường tương thích khác mà bạn đã đăng nhập, chẳng hạn Chrome trên máy tính tương thích khác dùng cùng Tài khoản Google.</p>
+    <p>Nếu tắt đồng bộ tùy chọn Chrome, các tùy chọn sẽ không đồng bộ sang môi trường Chrome khác. Các tùy chọn không tự động được chia sẻ với Tài khoản Google khác.</p>
+    <p>Nhà phát triển không thu thập hoặc quản lý tùy chọn trên máy chủ riêng. Đồng bộ tùy chọn không bao gồm dữ liệu hình ảnh, URL ảnh, kết quả hoặc điểm phân loại.</p>
+    <p>Xem <a href="https://developer.chrome.com/docs/extensions/reference/api/storage" target="_blank" rel="noopener noreferrer">Chrome Storage API</a> và <a href="https://policies.google.com/privacy?hl=vi" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>.</p>
+
+    <h3 id="diagnostic-logs">Nhật ký chẩn đoán trong bảng điều khiển dành cho nhà phát triển</h3>
+    <p>Tiện ích có thể ghi thông tin chẩn đoán vào bảng điều khiển dành cho nhà phát triển của trình duyệt để kiểm tra hoạt động và điều tra lỗi.</p>
+    <p>Thông tin có thể gồm tùy chọn, một phần URL ảnh, mã định danh ảnh, điểm phân loại, trạng thái xử lý và thông tin lỗi.</p>
+    <p>Thông tin được ghi vào bảng điều khiển trong trình duyệt. Tiện ích không gửi nhật ký đến máy chủ nhà phát triển hoặc dịch vụ phân tích bên ngoài, cũng không tự lưu trữ nhật ký lâu dài.</p>
+
     <h2 id="information_provision_to_third_parties">5. Cung cấp thông tin cho bên thứ ba</h2>
-    <p>Tiện ích mở rộng này không cung cấp, bán hoặc chia sẻ thông tin cho bất kỳ bên thứ ba nào.</p>
+    <p>Tiện ích không có cơ chế gửi dữ liệu hình ảnh hay kết quả phân loại đến máy chủ bên thứ ba. Nhà phát triển không thu thập, bán hoặc cung cấp các thông tin này cho bên thứ ba.</p>
+    <p>Xem các mục về <a href="#chrome-sync">đồng bộ tùy chọn tích hợp trong Chrome</a> và <a href="#public-documentation-website">kết nối với bên thứ ba trên trang tài liệu công khai</a>.</p>
+
+    <h3 id="limited-use">Tuân thủ chính sách dữ liệu người dùng của Cửa hàng Chrome trực tuyến</h3>
+    <p>Tiện ích xử lý dữ liệu người dùng theo chính sách dữ liệu người dùng của Cửa hàng Chrome trực tuyến, bao gồm các yêu cầu về Sử dụng có giới hạn (Limited Use).</p>
+    <p><a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer">Yêu cầu về Sử dụng có giới hạn của Cửa hàng Chrome trực tuyến</a></p>
+
+    <h2 id="public-documentation-website">Xử lý thông tin trên trang tài liệu công khai</h2>
+
+    <h3 id="github-pages">Xuất bản tài liệu bằng GitHub Pages</h3>
+    <p>Chính sách quyền riêng tư, hướng dẫn sử dụng và các tài liệu công khai khác được xuất bản bằng GitHub Pages do GitHub cung cấp.</p>
+    <p>Theo tài liệu chính thức của GitHub, khi bạn truy cập một trang GitHub Pages, địa chỉ IP được ghi và lưu vì mục đích bảo mật dù bạn có đăng nhập GitHub hay không.</p>
+    <p>GitHub xử lý thông tin này. Xem <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" target="_blank" rel="noopener noreferrer">tài liệu GitHub Pages</a> và <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Tuyên bố chung về quyền riêng tư của GitHub</a>.</p>
+
+    <h3 id="youtube-embedded-video">Video YouTube nhúng trên trang tài liệu công khai</h3>
+    <p>Chính sách quyền riêng tư và hướng dẫn sử dụng trên trang này có video giới thiệu được nhúng bằng chế độ tăng cường quyền riêng tư của YouTube.</p>
+    <p>Chỉ truy cập trang sẽ không tải trình phát nhúng. Trình phát chỉ tải và kết nối với YouTube cùng các dịch vụ liên quan khi bạn chọn hiển thị video.</p>
+    <p>Kết nối có thể gửi địa chỉ IP, thông tin trình duyệt hoặc thiết bị và thông tin nguồn giới thiệu đến các dịch vụ đó. Bên thứ ba có thể dùng cookie hoặc công nghệ tương tự khi hiển thị hoặc xem video.</p>
+    <p>Xem <a href="https://policies.google.com/privacy?hl=vi" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a> và <a href="https://www.youtube.com/t/terms?hl=vi" target="_blank" rel="noopener noreferrer">Điều khoản dịch vụ của YouTube</a>.</p>
+    <p>Video không tự động phát. Bạn có thể tìm hiểu cách dùng tiện ích qua văn bản và hình ảnh mà không cần xem video.</p>
+    <p>Đóng video sẽ gỡ trình phát, nhưng không xóa dữ liệu đã gửi đến YouTube và dịch vụ liên quan hoặc cookie do bên thứ ba lưu.</p>
+    <p>Chọn liên kết trực tiếp sẽ mở trang web YouTube.</p>
+    <p>Trang này không tự thu thập hoặc lưu lịch sử xem của từng người qua video nhúng và không lưu lâu dài lựa chọn đồng ý hiển thị. Trang không bổ sung chức năng phân tích hay theo dõi riêng cho video.</p>
+    <p>Video thuộc trang tài liệu công khai và không thay đổi cách tiện ích xử lý dữ liệu hình ảnh, kết quả, điểm phân loại hoặc tùy chọn.</p>
 
     <h2 id="authority_to_use">6. Các quyền được sử dụng</h2>
     <p>Các quyền Chrome mà tiện ích mở rộng này yêu cầu và lý do sử dụng như sau.</p>

@@ -491,6 +491,8 @@
       h2 { font-size: 16px; }
     }
   </style>
+  <link rel="stylesheet" href="./assets/css/demo-video.css">
+  <script src="./assets/js/demo-video.js" defer></script>
 </head>
 <body>
 <div class="container">
@@ -517,17 +519,42 @@
   <div class="header">
     <div class="product-name">🛡️ がぞうみまもり | Xセンシティブ画像フィルター</div>
     <h1>操作マニュアル</h1>
-    <div class="updated">最終更新日：2026年9月30日 ／ 対応バージョン：v2.2.1</div>
+    <div class="updated">最終更新日：2026年12月20日 ／ 対応バージョン：v2.2.1</div>
   </div>
 
   <!-- ===== SUMMARY ===== -->
   <div class="summary-box">
-    <p>📌 本Google Chrome拡張機能は、あなたの画像データや個人情報を外部サーバーへ一切送信しません。すべての処理はお使いのブラウザ内のみで完結します。無料でご利用いただける機能です。</p>
+    <p>📌 本Google Chrome拡張機能の画像判定は、お使いのブラウザ内で完結します。本拡張機能は、画像データや判定結果を外部サーバーへ送信しません。無料でご利用いただける拡張機能です。</p>
+    <p>拡張機能の設定値は、Chromeの同期機能（同じGoogleアカウントで利用する別の対応Chrome環境でも設定を利用できる機能）によって同期される場合があります。</p>
+    <p>設定値が他のGoogleアカウントへ自動的に共有されるものではありません。</p>
+    <p>設定の保存・同期や公開資料Webサイトにおける情報の取り扱いについては、<a href="./privacy-policy.html">プライバシーポリシー</a>をご確認ください。</p>
   </div>
 
+  <p><a class="demo-video-toc-link" href="#toc-title">目次を見る</a></p>
+
+  <section id="demo-video" class="demo-video" aria-labelledby="demo-video-title">
+    <h2 id="demo-video-title">アプリ紹介動画</h2>
+    <p>「がぞうみまもり」の目的、導入方法、使い方を動画でご確認いただけます。</p>
+    <div id="demo-video-connection">
+      <p>動画は、利用者様が表示を選択した場合にのみ読み込まれます。動画を表示すると、YouTubeおよび関連サービスに接続し、IPアドレスやブラウザに関する情報などが送信される場合があります。また、Cookieや類似の技術が使用される場合があります。</p>
+      <p>動画の埋め込みには、YouTubeのプライバシー強化モードを使用しています。</p>
+      <p>詳しくは、<a href="./privacy-policy.html#youtube-embedded-video">プライバシーポリシー</a>および<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Googleのプライバシーポリシー</a>をご確認ください。</p>
+      <p>ボタンを押すまで、動画プレーヤーはYouTubeへ接続しません。</p>
+    </div>
+    <button type="button" data-demo-video-show aria-describedby="demo-video-connection" hidden>同意して動画を表示する</button>
+    <button type="button" data-demo-video-hide hidden>動画を閉じる</button>
+    <div data-demo-video-player></div>
+    <div role="status"></div>
+    <p><a data-demo-video-direct href="https://www.youtube.com/watch?v=s4CxPT-Qi_g" target="_blank" rel="noopener noreferrer">YouTubeで動画を見る（別タブで開きます）</a></p>
+    <p>動画は自動再生されません。表示後に、YouTubeプレーヤーの再生ボタンを押してご覧ください。</p>
+    <p>動画内の画面や操作方法は、現在のバージョンと一部異なる場合があります。</p>
+    <p>動画を視聴しなくても、説明文や画像から本拡張機能の使い方をご確認いただけます。</p>
+  </section>
+
   <!-- ===== TOC ===== -->
-  <h2>目次</h2>
+  <h2 id="toc-title" tabindex="-1">目次</h2>
   <ul>
+    <li><a href="#demo-video">アプリ紹介動画</a></li>
     <li><a href="#introduction">1. はじめに</a></li>
     <li><a href="#install">2. Chrome拡張機能のインストール手順</a></li>
     <li><a href="#sensitivity">3. 画像ブロック感度（閾値）について</a></li>
